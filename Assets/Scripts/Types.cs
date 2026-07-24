@@ -125,6 +125,10 @@ public interface Weapon : Collectible
     public void OnSecondaryFire();
 
     public void OnReload();
+    
+    public float Accuracy { get; }
+    
+    public bool IsTwoHanded { get; }
 }
 
 public interface IDamageable
