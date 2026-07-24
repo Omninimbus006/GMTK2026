@@ -22,7 +22,6 @@ public class WeaponControl : MonoBehaviour
     {
         if (Weapon != null)
         {
-            
             return false;
         }
 
