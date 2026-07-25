@@ -20,7 +20,7 @@ public class WeaponControl : MonoBehaviour
         upgradesManager = GetComponentInParent<UpgradesManager>();
         statusManager = GetComponentInParent<StatusManager>();
         RegisterWeapon(typeof(Pistol), true);
-        RegisterWeapon(typeof(Pistol), false);
+        RegisterWeapon(typeof(SMG), false);
     }
 
     public void RegisterWeapon(Type thingType, bool isLeft)
@@ -71,8 +71,7 @@ public class WeaponControl : MonoBehaviour
         Vector3 spawnPosition;
         if (isLeft) { spawnPosition = leftMountPoint.position; }
         else { spawnPosition = transform.position; }
-        Quaternion spawnRotation = Quaternion.identity;
-        Instantiate(obj, spawnPosition, spawnRotation,transform);
+        Instantiate(obj, spawnPosition, obj.transform.rotation,transform);
     }
 
     public void DeregisterWeapon(bool isLeft, bool isTwoHanded)
