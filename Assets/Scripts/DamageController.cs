@@ -29,6 +29,8 @@ public class  DamageController : MonoBehaviour, IDamageable, IDestroyable
     }
 
     private float maxHP;
+    
+    public float DamageReduction { get; protected set; }
 
     [SerializeField]
     private GameObject destroyEffectPrefab;
@@ -56,42 +58,60 @@ public class  DamageController : MonoBehaviour, IDamageable, IDestroyable
         statsManager = GetComponent<StatsManager>();
         statsManager.OnStatModifierChanged += OnStatChanged;
         maxHP = statsManager.GetStat(Stat.Health);
+        DamageReduction = statsManager.GetStat(Stat.DamageReduction);
+        hp =  maxHP;
     }
 
     private void OnStatChanged(StatModifierChangedEventArgs args)
     {
-        if (args.Stat == Stat.Health)
+        switch (args.Stat)
         {
-            float newHealth = statsManager.GetStat(Stat.Health);
+            case Stat.Health:
+            {
+                float newHealth = statsManager.GetStat(Stat.Health);
 
-            if (newHealth > maxHP)
-            {
-                hp += newHealth - maxHP;
-                maxHP = newHealth;
-            }
-            else
-            {
-                maxHP = newHealth;
-                if (hp > maxHP)
+                if (newHealth > maxHP)
                 {
-                    hp = maxHP;
+                    hp += newHealth - maxHP;
+                    maxHP = newHealth;
                 }
+                else
+                {
+                    maxHP = newHealth;
+                    if (hp > maxHP)
+                    {
+                        hp = maxHP;
+                    }
+                }
+
+                break;
             }
+            case Stat.DamageReduction:
+                DamageReduction = statsManager.GetStat(Stat.DamageReduction);
+                break;
         }
     }
 
-protected virtual void Internal_Damage(float amount, EffectSource source)
+    protected virtual void Internal_Damage(float amount, EffectSource source)
     {
-        hp -= amount;
+        float newAmount = amount * (1f - Mathf.Clamp(DamageReduction, 0f, 90f) / 100f);
+        hp -= newAmount;
 
         if (HP <= 0)
         {
+            DestroyEventArgs destroyEventArgs = new DestroyEventArgs(source);
+            OnDestroy?.Invoke(destroyEventArgs);
+            if (destroyEventArgs.Cancel)
+            {
+                return;
+            }
             Internal_Destroy(source);
         }
     }
 
     protected virtual void Internal_Destroy(EffectSource source)
     {
+        OnDestroyed?.Invoke(new DestroyedEventArgs(source));
         if (destroyOptions.HasFlag(DestroyOptions.Effects))
         {
             PlayDestroyEffects();
@@ -116,8 +136,7 @@ protected virtual void Internal_Damage(float amount, EffectSource source)
     /// </summary>
     /// <param name="amount">The amount of damage to deal</param>
     /// <param name="source">EffectSource of the attacker</param>
-    /// <param name="direct">Should this damage bypass resistance</param>
-    public void Damage(float amount, EffectSource source, bool direct = false)
+    public void Damage(float amount, EffectSource source)
     {
         DamageEventArgs e = new DamageEventArgs(amount, source);
         InvokeOnDamage(e); 
@@ -193,7 +212,7 @@ protected virtual void Internal_Damage(float amount, EffectSource source)
     
     private void PlayDestroyEffects()
     {
-        if (destroyEffectPrefab != null)
+        if (destroyEffectPrefab)
         {
             Instantiate(destroyEffectPrefab, transform.position, transform.rotation);
         }

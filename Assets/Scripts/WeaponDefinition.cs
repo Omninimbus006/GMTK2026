@@ -11,8 +11,11 @@ public class Pistol:Weapon
     public override bool isTwoHanded { get; } = false;
     public override float ammoAndDurability { get; set; } = 85;
     public override float magSize { get; } = 17;
-    public override float timeBetwenShots { get; } = 0.5f;
-    public override float Accuracy { get; } = 0.1f;
+    public override float timeBetweenShots { get; } = 0.5f;
+    public override float reloadTime { get; protected set; } = 2f;
+    [field: SerializeField]
+    public override GameObject hitEffect { get; protected set; }
+    public override float Inaccuracy { get; } = 0.01f;
     public override int numberOfShots { get; } = 1;
     public override float currentMag { get; set; } = 17;
     private GameObject loadedModel;
@@ -29,8 +32,11 @@ public class SMG:Weapon
     public override bool isTwoHanded { get; } = false;
     public override float ammoAndDurability { get; set; } = 240;
     public override float magSize { get; } = 30;
-    public override float timeBetwenShots { get; } = 0.2f;
-    public override float Accuracy { get; } = 0.3f;
+    public override float timeBetweenShots { get; } = 0.2f;
+    public override float reloadTime { get; protected set; } = 3.5f;
+    [field: SerializeField]
+    public override GameObject hitEffect { get; protected set; }
+    public override float Inaccuracy { get; } = 0.05f;
     public override int numberOfShots { get; } = 1;
     public override float currentMag { get; set; } = 30;
     private GameObject loadedModel;

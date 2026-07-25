@@ -7,6 +7,7 @@ using System.ComponentModel;
 using UnityEngine;
 using UnityEngine.Rendering;
 using TMPro;
+using Random = UnityEngine.Random;
 
 public class Types
 {
@@ -129,28 +130,59 @@ public abstract class ThingInHand : MonoBehaviour, Collectible
 
 public abstract class Weapon : ThingInHand
 {
+    public WeaponControl control { get; set; }
+    
     public abstract float baseDmg { get; }
     public abstract float magSize { get; }
     public virtual float currentMag { get; set; }
-    public abstract float Accuracy { get; }
+    public abstract float Inaccuracy { get; }
     public abstract int numberOfShots { get; }
-    public abstract float timeBetwenShots { get; }
+    public abstract float timeBetweenShots { get; }
     private bool isShooting { get; set; }
-    public virtual void OnReload()
+    public abstract float reloadTime { get; protected set; }
+    public bool isReloading { get; protected set; }
+    
+    public abstract GameObject hitEffect { get; protected set; }
+
+    private float shootTimer;
+
+    private void Start()
     {
-        ammoAndDurability -= magSize - currentMag;
-        currentMag = magSize;
+        hitEffect = Resources.Load<GameObject>("HitImpacts/StoneImpacts");
         ammoCounter.text = $"{currentMag}/{ammoAndDurability}";
     }
+
+    public virtual void OnReload()
+    {
+        isReloading = true;
+        StartCoroutine(Reload());
+    }
+
+    protected virtual IEnumerator Reload()
+    {
+        yield return new WaitForSeconds(reloadTime * control.GetReloadSpeedModifier());
+        int newMagSize = Mathf.RoundToInt(magSize * control.GetMagSizeModifier());
+        if (ammoAndDurability > newMagSize)
+        {
+            ammoAndDurability -= newMagSize - currentMag;
+            currentMag = newMagSize;
+        }
+        else
+        {
+            currentMag = ammoAndDurability;
+            ammoAndDurability = 0;
+        }
+
+        isReloading = false;
+        ammoCounter.text = $"{currentMag}/{ammoAndDurability}";
+    }
+    
     public override void OnFirePressed()
     {
-        Debug.Log("OnFirePressed");
         isShooting = true;
-        StartCoroutine(Shoot());
     }
     public override void OnFireReleased()
     {
-        Debug.Log("OnFireReleased");
         isShooting = false;
     }
     public override void OnSecondFirePressed()
@@ -161,20 +193,41 @@ public abstract class Weapon : ThingInHand
     {
         
     }
-    private IEnumerator Shoot()
+
+    private void Update()
     {
-        while (isShooting)
+        shootTimer -= Time.deltaTime;
+        
+        if (isShooting && !isReloading && shootTimer <= 0f && currentMag > 0)
         {
-            if (currentMag > 0)
+            for (int i = 0; i < numberOfShots; i++)
             {
-                currentMag--;
+                Shoot();
             }
-            else
-            {
-                Debug.Log("OutOfAmmo");
-            }
+            
+            currentMag--;
             ammoCounter.text = $"{currentMag}/{ammoAndDurability}";
-            yield return new WaitForSeconds(timeBetwenShots);
+            shootTimer = timeBetweenShots;
+        }
+    }
+
+    protected virtual void Shoot()
+    {
+        Vector3 fireAngles = new Vector3(0f, 0f, 1f);
+        fireAngles.x += Random.Range(-Inaccuracy, Inaccuracy);
+        fireAngles.y += Random.Range(-Inaccuracy, Inaccuracy);
+        fireAngles = control.FirePoint.TransformDirection(fireAngles);
+        
+        if (Physics.Raycast(control.FirePoint.position, fireAngles, out RaycastHit hit, 300f))
+        {
+            IDamageable damageable = hit.transform.GetComponent<IDamageable>();
+
+            damageable?.Damage(baseDmg * control.GetDamageModifier(), new EffectSource());
+
+            if (hitEffect)
+            {
+                Instantiate(hitEffect, hit.point, Quaternion.LookRotation(hit.normal));
+            }
         }
     }
 }
@@ -211,9 +264,8 @@ public interface IDamageable
     /// </summary>
     /// <param name="amount">The amount of damage to deal</param>
     /// <param name="source">EffectSource of the attacker</param>
-    /// <param name="direct">Should this damage bypass resistance</param>
     // ReSharper disable Unity.PerformanceAnalysis
-    public void Damage(float amount, EffectSource source, bool direct = false);
+    public void Damage(float amount, EffectSource source);
 
     /// <summary>
     /// Restores hitpoints to the object, if possible. Does not affect shields or armor.
@@ -306,6 +358,12 @@ public struct EffectSource
     /// May be null if the source is not an object (e.g., environmental damage).
     /// </summary>
     public GameObject sourceObject;
+    
+    public EffectSource(SourceType sourceType, GameObject sourceObject)
+    {
+        this.sourceType = sourceType;
+        this.sourceObject = sourceObject;
+    }
 }
 
 public class RepairedEventArgs : EventArgs

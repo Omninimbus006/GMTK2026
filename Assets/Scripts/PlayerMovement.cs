@@ -144,6 +144,9 @@ public class PlayerMovement : MonoBehaviour
         if (Grounded || jumpsRemaining > 0)
         {
             jumpsRemaining--;
+
+            groundNormal = Vector3.up;
+            Grounded = false;
             
             rb.AddForce(Vector3.up * jumpForce, ForceMode.Impulse);
         }
@@ -193,18 +196,16 @@ public class PlayerMovement : MonoBehaviour
     {
         if (collision.contactCount > 0)
         {
-            float angle;
-
             foreach (ContactPoint contact in collision.contacts)
             {
-                angle = Vector3.Angle(contact.normal, Vector3.up);
-                if (angle < 45f)
+                if (Vector3.Angle(contact.normal, Vector3.up) <= 45f)
                 {
                     Grounded = true;
                     
                     if (Crouching)
                     {
-                        rb.linearVelocity = Vector3.ProjectOnPlane(rb.linearVelocity, Vector3.up);
+                        float magnitude = rb.linearVelocity.magnitude;
+                        rb.linearVelocity = Vector3.ProjectOnPlane(rb.linearVelocity, Vector3.up).normalized * magnitude;
                     }
                     
                     groundNormal = contact.normal;
@@ -223,7 +224,7 @@ public class PlayerMovement : MonoBehaviour
     {
         Vector3 position = transform.position;
         RaycastHit hit;
-        if (Physics.Raycast(position, Vector3.down, out hit, 1.5f))
+        if (Physics.Raycast(position, Vector3.down, out hit, 2f))
         {
             return hit.point - position;
         }
