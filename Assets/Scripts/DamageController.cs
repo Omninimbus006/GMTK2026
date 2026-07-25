@@ -2,7 +2,7 @@ using UnityEngine;
 
 [DisallowMultipleComponent]
 [RequireComponent(typeof(StatsManager))]
-public class DamageController : MonoBehaviour, IDamageable, IDestroyable
+public class  DamageController : MonoBehaviour, IDamageable, IDestroyable
 {
     private StatsManager statsManager;
 
