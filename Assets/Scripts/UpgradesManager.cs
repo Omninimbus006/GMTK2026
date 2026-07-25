@@ -42,7 +42,6 @@ public class UpgradesManager : MonoBehaviour, IUpgradable
     public float ApplyModifiers(float input, Stat stat)
     {
         input += Upgrades.Sum(upgrade => upgrade.Modifiers.Where(modifier => modifier.Stat == stat && modifier.ModifierType == ModifierType.Flat).Sum(modifier => modifier.Modifier));
-        
         input *= 1 + Upgrades.Sum(upgrade => upgrade.Modifiers.Where(modifier => modifier.Stat == stat && modifier.ModifierType == ModifierType.Flat).Sum(modifier => modifier.Modifier));
 
         return input;

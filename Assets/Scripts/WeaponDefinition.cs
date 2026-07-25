@@ -1,0 +1,17 @@
+using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using UnityEngine;
+using UnityEngine.Rendering;
+
+public class Pistol:Weapon
+{
+    public override float baseDmg { get; } = 10;
+    public override Rarity Rarity { get; } = Rarity.Common;
+    public override bool isTwoHanded { get; } = false;
+    public override float ammoAndDurability { get; set; } = 85;
+    public override float magSize { get; } = 17;
+    public override float Accuracy { get; } = 0.1f;
+    public override int numberOfShots { get; } = 1;
+    public override GameObject Model { get; } = Resources.Load<GameObject>("WeaponModels/Pistol_1");
+}
