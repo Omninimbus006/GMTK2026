@@ -57,6 +57,8 @@ public class PlayerMovement : MonoBehaviour
 
     private int maxJumps;
     
+    private Vector3 groundNormal = Vector3.up;
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Start()
     {
@@ -111,26 +113,15 @@ public class PlayerMovement : MonoBehaviour
             float magn = direction.magnitude;
             direction = direction.normalized;
             direction *= magn;
-        
-            rb.AddForce(direction, ForceMode.Acceleration);   
-        }
-        
-        if (!Grounded)
-        {
-            Grounded = Physics.CheckSphere(transform.position + Vector3.down * 0.5f, 0.3f, LayerMask.GetMask("Ground"));
+
             if (Grounded)
             {
-                jumpsRemaining = (int)stats.GetStat(Stat.Jumps);
-
-                if (Crouching)
-                {
-                    rb.linearVelocity = Vector3.ProjectOnPlane(rb.linearVelocity, Vector3.up);
-                }
+                Vector3 slopeCorrection = (groundNormal * Physics.gravity.y / groundNormal.y) * 0.25f;
+                slopeCorrection.y = 0f;
+                direction += slopeCorrection;
             }
-        }
-        else
-        {
-            Grounded = Physics.CheckSphere(transform.position + Vector3.down * 0.5f, 0.3f, LayerMask.GetMask("Ground"));
+        
+            rb.AddForce(direction, ForceMode.Acceleration);   
         }
         
         // Handle look movement
@@ -196,5 +187,61 @@ public class PlayerMovement : MonoBehaviour
     public static void ReleaseCursor()
     {
         Cursor.lockState = CursorLockMode.None;
+    }
+
+    private void OnCollisionStay(Collision collision)
+    {
+        if (collision.contactCount > 0)
+        {
+            float angle;
+
+            foreach (ContactPoint contact in collision.contacts)
+            {
+                angle = Vector3.Angle(contact.normal, Vector3.up);
+                if (angle < 45f)
+                {
+                    Grounded = true;
+                    
+                    if (Crouching)
+                    {
+                        rb.linearVelocity = Vector3.ProjectOnPlane(rb.linearVelocity, Vector3.up);
+                    }
+                    
+                    groundNormal = contact.normal;
+                    return;
+                }
+            }
+
+            if (VectorToGround().magnitude > 0.2f)
+            {
+                Grounded = false;
+            }
+        }
+    }
+    
+    private Vector3 VectorToGround()
+    {
+        Vector3 position = transform.position;
+        RaycastHit hit;
+        if (Physics.Raycast(position, Vector3.down, out hit, 1.5f))
+        {
+            return hit.point - position;
+        }
+        else
+        {
+            return Vector3.positiveInfinity;
+        }
+    }
+
+    private void OnCollisionExit(Collision collision)
+    {
+        foreach (ContactPoint contact in collision.contacts)
+        {
+            if (Vector3.Angle(contact.normal, Vector3.up) <= 45f)
+            {
+                groundNormal = Vector3.up;
+                Grounded = false;
+            }   
+        }
     }
 }
