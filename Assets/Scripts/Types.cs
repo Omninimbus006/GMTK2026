@@ -157,19 +157,19 @@ public abstract class Weapon : ThingInHand
 
 public abstract class Tool : ThingInHand
 {
-    public virtual void OnFirePressed()
+    public override void OnFirePressed()
     {
         
     }
-    public virtual void OnFireReleased()
+    public override void OnFireReleased()
     {
         
     }
-    public virtual void OnSecondFirePressed()
+    public override void OnSecondFirePressed()
     {
         
     }
-    public virtual void OnSecondFireReleased()
+    public override void OnSecondFireReleased()
     {
         
     }
