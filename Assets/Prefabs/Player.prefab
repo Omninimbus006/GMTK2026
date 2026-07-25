@@ -505,6 +505,7 @@ GameObject:
   - component: {fileID: 3665940733512051695}
   - component: {fileID: 7107416249822318932}
   - component: {fileID: 4739489822643515690}
+  - component: {fileID: 662606855013226378}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -699,6 +700,7 @@ MonoBehaviour:
   destroyEffectPrefab: {fileID: 0}
   impulseSource: {fileID: 4739489822643515690}
   gameOverScreen: {fileID: 1617357869235710649}
+  <Regen>k__BackingField: 0
 --- !u!114 &4739489822643515690
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -752,6 +754,24 @@ MonoBehaviour:
     DissipationDistance: 100
     PropagationSpeed: 343
   DefaultVelocity: {x: 0, y: -1, z: 0}
+--- !u!114 &662606855013226378
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9179139255179301723}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fbf3b91765b310c5a0e44f1891bbe5e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  <IsInvisible>k__BackingField: 0
+  <DetectionCenter>k__BackingField: {fileID: 3401255909896976365}
+  <DetectionPoints>k__BackingField:
+  - {x: 0, y: 0, z: 0}
+  - {x: 0, y: 0.65, z: 0}
+  - {x: 0, y: -0.65, z: 0}
 --- !u!1001 &5709320440409008965
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -7,6 +7,9 @@ using System.ComponentModel;
 using UnityEngine;
 using UnityEngine.Rendering;
 using TMPro;
+using Unity.Collections.LowLevel.Unsafe;
+using UnityEngine.AI;
+using UnityEngine.Assertions;
 using Random = UnityEngine.Random;
 
 public class Types
@@ -715,4 +718,162 @@ public interface IStatusEffectable
     public delegate void StatusModifierChanged(StatModifierChangedEventArgs args);
     
     public event  StatusModifierChanged OnStatusModifierChanged;
+}
+
+[RequireComponent(typeof(StatsManager))]
+[RequireComponent(typeof(DamageController))]
+public abstract class Enemy : MonoBehaviour
+{
+    protected Transform _target;
+
+    protected Vector3 _moveTarget;
+    
+    protected StatsManager _statsManager;
+    
+    protected DamageController _damageController;
+
+    protected virtual void Start()
+    {
+        _target = GameObject.Find("Player").transform;
+        _statsManager = GetComponent<StatsManager>();
+        _damageController = GetComponent<DamageController>();
+        if (!_target)
+        {
+            Debug.LogWarning("Could not find Player, enemy target null!");
+        }
+    }
+}
+
+public interface IDetectable
+{
+    public bool IsInvisible { get; }
+    public Transform DetectionCenter { get; }
+    public List<Vector3> DetectionPoints { get; }
+}
+
+public abstract class Detector : MonoBehaviour
+{
+    protected bool Searching { get; set; }
+    
+    [field: SerializeField]
+    protected Transform Sensor { get; set; }
+
+    public Dictionary<IDetectable, bool> Targets { get; } = new Dictionary<IDetectable, bool>();
+
+    [field: SerializeField]
+    protected LayerMask LOSMask { get; set; }
+    
+    [field: SerializeField]
+    protected float VisionRange { get; set; }
+    
+    [field: SerializeField]
+    protected float FieldOfView { get; set; }
+    
+    [field: SerializeField]
+    protected float SearchFrequency { get; set; }
+
+    public delegate void DetectionEvent(IDetectable target);
+
+    public event DetectionEvent OnTargetDetected;
+    public event DetectionEvent OnTargetLost;
+
+    protected virtual void Start()
+    {
+        StartCoroutine(Search());
+    }
+
+    protected virtual bool TargetInLOS(IDetectable target)
+    {
+        foreach (Vector3 point in target.DetectionPoints)
+        {
+            Vector3 pointPos = target.DetectionCenter.position + point;
+            if (!Physics.Raycast(Sensor.position, pointPos - Sensor.position, Mathf.Min(VisionRange, Vector3.Distance(Sensor.position, pointPos)), LOSMask))
+            {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
+    protected virtual bool TargetInFOV(IDetectable target)
+    {
+        return Vector3.Angle(Sensor.forward, target.DetectionCenter.position - Sensor.position) <= FieldOfView;
+    }
+    
+    protected virtual bool TargetInFOVPrecise(IDetectable target)
+    {
+        foreach (Vector3 point in target.DetectionPoints)
+        {
+            Vector3 pointPos = target.DetectionCenter.position + point;
+            if (Vector3.Angle(Sensor.forward, pointPos - Sensor.position) <= FieldOfView)
+            {
+                return true;
+            }
+        }
+        
+        return false;
+    }
+
+    protected virtual IEnumerator Search()
+    {
+        while (true)
+        {
+            if (Searching)
+            {
+                foreach (KeyValuePair<IDetectable, bool> target in Targets)
+                {
+                    if (TargetInFOV(target.Key) && TargetInLOS(target.Key))
+                    {
+                        if (!target.Value)
+                        {
+                            OnTargetDetected?.Invoke(target.Key);
+                            Targets[target.Key] = true;
+                        }
+                    }
+                    else
+                    {
+                        if (target.Value)
+                        {
+                            OnTargetLost?.Invoke(target.Key);
+                            Targets[target.Key]  = false;
+                        }
+                    }
+                }
+            }
+            
+            yield return new WaitForSeconds(SearchFrequency);
+        }
+    }
+}
+
+public class BasicEnemyDetector : Detector
+{
+    
+}
+
+[RequireComponent(typeof(NavMeshAgent))]
+public abstract class NavMeshEnemy : Enemy
+{
+    protected NavMeshAgent _agent;
+
+    protected override void Start()
+    {
+        base.Start();
+        _agent = GetComponent<NavMeshAgent>();
+        _statsManager.OnStatModifierChanged += OnStatChanged;
+    }
+
+    protected virtual bool TrySetMoveTarget(Vector3 target)
+    {
+        return _agent.SetDestination(target);
+    }
+
+    private void OnStatChanged(StatModifierChangedEventArgs args)
+    {
+        if (args.Stat == Stat.Speed)
+        {
+            _agent.speed = _statsManager.GetStat(Stat.Speed);
+        }
+    }
 }
