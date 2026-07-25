@@ -4,7 +4,7 @@ using UnityEngine;
 [RequireComponent(typeof(StatsManager))]
 public class  DamageController : MonoBehaviour, IDamageable, IDestroyable
 {
-    private StatsManager statsManager;
+    protected StatsManager statsManager;
 
     [SerializeField]
     protected DestroyOptions destroyOptions = DestroyOptions.None;
@@ -53,7 +53,7 @@ public class  DamageController : MonoBehaviour, IDamageable, IDestroyable
     /// <inheritdoc />
     public event IDestroyable.DestroyedEventHandler OnDestroyed;
 
-    private void Start()
+    protected virtual void Start()
     {
         statsManager = GetComponent<StatsManager>();
         statsManager.OnStatModifierChanged += OnStatChanged;
@@ -62,7 +62,7 @@ public class  DamageController : MonoBehaviour, IDamageable, IDestroyable
         hp =  maxHP;
     }
 
-    private void OnStatChanged(StatModifierChangedEventArgs args)
+    protected virtual void OnStatChanged(StatModifierChangedEventArgs args)
     {
         switch (args.Stat)
         {

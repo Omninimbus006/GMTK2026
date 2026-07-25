@@ -13,11 +13,16 @@ public class PlayerDamageController : DamageController
     private GameObject gameOverScreen;
 
     private float timeScale = 1;
+    
+    [field: SerializeField]
+    public float Regen { get; private set; }
 
-    private void Start()
+    protected override void Start()
     {
+        base.Start();
         impulseSource = GetComponent<CinemachineImpulseSource>();
-        Assert.IsNotNull(gameOverScreen);
+        Assert.IsNotNull(gameOverScreen, "GameOverScreen was null!");
+        Regen = statsManager.GetStat(Stat.Regen);
     }
 
     /// <inheritdoc />
@@ -41,6 +46,23 @@ public class PlayerDamageController : DamageController
         {
             timeScale -= 0.01f;
             yield return new WaitForSecondsRealtime(duration * 0.01f);
+        }
+    }
+
+    private void Update()
+    {
+        if (Regen > 0f && HP < MaxHP)
+        {
+            Internal_Repair(Regen * Time.deltaTime, new EffectSource(SourceType.Special, gameObject));
+        }
+    }
+    
+    protected override void OnStatChanged(StatModifierChangedEventArgs args)
+    {
+        base.OnStatChanged(args);
+        if (args.Stat == Stat.Regen)
+        {
+            Regen = statsManager.GetStat(Stat.Regen);
         }
     }
 }
