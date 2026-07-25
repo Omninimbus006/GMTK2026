@@ -1293,6 +1293,10 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
+    - target: {fileID: 3199641718464332858, guid: b93ab55ad53ebef0e8aac0e0dacd7e32, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 40cb76f63707c07028b4b8c31822f18d, type: 2}
     - target: {fileID: 7171058562028668902, guid: b93ab55ad53ebef0e8aac0e0dacd7e32, type: 3}
       propertyPath: m_Layer
       value: 3
