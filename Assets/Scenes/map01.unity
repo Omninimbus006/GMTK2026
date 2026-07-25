@@ -130,7 +130,8 @@ GameObject:
   - component: {fileID: 11067432}
   - component: {fileID: 11067431}
   - component: {fileID: 11067430}
-  m_Layer: 0
+  - component: {fileID: 11067433}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_02_Yellow (8)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -204,11 +205,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.24149337, y: -0.6645909, z: -0.6645909, w: -0.24149294}
   m_LocalPosition: {x: -15.97, y: 1.8900001, z: -12.93}
-  m_LocalScale: {x: 119.33455, y: 119.33455, z: 119.33456}
+  m_LocalScale: {x: 119.33454, y: 119.33454, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: -219.939}
+--- !u!64 &11067433
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 11067429}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1980196398115357578, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1001 &12053462
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -266,6 +289,10 @@ PrefabInstance:
       value: Rock (17)
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -283,6 +310,143 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4394719980680197349, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
   m_PrefabInstance: {fileID: 12053462}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &15317205
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 15317206}
+  - component: {fileID: 15317208}
+  - component: {fileID: 15317207}
+  m_Layer: 5
+  m_Name: RightAmmoCount
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &15317206
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 15317205}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1303695515}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 1, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
+  m_AnchoredPosition: {x: -139.67773, y: 75.23578}
+  m_SizeDelta: {x: 231.53406, y: 50}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &15317207
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 15317205}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: New Text
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 53
+  m_fontSizeBase: 53
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &15317208
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 15317205}
+  m_CullTransparentMesh: 1
 --- !u!43 &21088280
 Mesh:
   m_ObjectHideFlags: 0
@@ -472,7 +636,8 @@ GameObject:
   - component: {fileID: 77347851}
   - component: {fileID: 77347850}
   - component: {fileID: 77347849}
-  m_Layer: 0
+  - component: {fileID: 77347852}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_01_Orange (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -546,11 +711,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.70701414, y: -0.011457442, z: -0.011457447, w: 0.70701385}
   m_LocalPosition: {x: 0.3, y: 1.95, z: -2.96}
-  m_LocalScale: {x: 119.33455, y: 119.33458, z: 119.33459}
+  m_LocalScale: {x: 119.33454, y: 119.33457, z: 119.33459}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &77347852
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 77347848}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -6775281492925047525, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!43 &78052502
 Mesh:
   m_ObjectHideFlags: 0
@@ -740,7 +927,8 @@ GameObject:
   - component: {fileID: 85314269}
   - component: {fileID: 85314268}
   - component: {fileID: 85314267}
-  m_Layer: 0
+  - component: {fileID: 85314270}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_01_Blue_ (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -814,11 +1002,170 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.26206395, y: 0.6656818, z: 0.6462802, w: -0.26554123}
   m_LocalPosition: {x: -19.99, y: 4.54, z: 18.5}
-  m_LocalScale: {x: 110.72632, y: 110.72629, z: 110.72631}
+  m_LocalScale: {x: 110.72632, y: 110.72627, z: 110.7263}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &85314270
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 85314266}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -4508020547389175349, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
+--- !u!1 &98639438
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 98639439}
+  - component: {fileID: 98639441}
+  - component: {fileID: 98639440}
+  m_Layer: 5
+  m_Name: LeftAmmoCount
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &98639439
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 98639438}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1303695515}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 152.45776, y: 75.23578}
+  m_SizeDelta: {x: 231.5341, y: 50}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &98639440
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 98639438}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: New Text
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 53
+  m_fontSizeBase: 53
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &98639441
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 98639438}
+  m_CullTransparentMesh: 1
 --- !u!1 &98932521
 GameObject:
   m_ObjectHideFlags: 0
@@ -833,7 +1180,7 @@ GameObject:
   - component: {fileID: 98932524}
   - component: {fileID: 98932523}
   - component: {fileID: 98932522}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: PolyShape (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1243,12 +1590,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 98932521}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 7.4189954, y: -1.0000001, z: 17.66289}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 7.4189954, y: -1, z: 17.66289}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &120916461
 GameObject:
@@ -1264,7 +1611,7 @@ GameObject:
   - component: {fileID: 120916464}
   - component: {fileID: 120916463}
   - component: {fileID: 120916462}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: PolyShape (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2166,12 +2513,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 120916461}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -1, z: 0, w: 0}
+  m_LocalRotation: {x: -0, y: -1, z: -0, w: 0}
   m_LocalPosition: {x: -24.303404, y: -1, z: 23.789007}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: -180, z: 0}
 --- !u!1 &127018416
 GameObject:
@@ -2184,7 +2531,8 @@ GameObject:
   - component: {fileID: 127018419}
   - component: {fileID: 127018418}
   - component: {fileID: 127018417}
-  m_Layer: 0
+  - component: {fileID: 127018420}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_02_Orange (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2258,11 +2606,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.70701414, y: -0.011457442, z: -0.011457447, w: 0.70701385}
   m_LocalPosition: {x: 3.539473, y: 1.914623, z: -3.0613143}
-  m_LocalScale: {x: 119.33455, y: 119.33458, z: 119.33459}
+  m_LocalScale: {x: 119.33454, y: 119.33457, z: 119.33459}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &127018420
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 127018416}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 5270587515544080718, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &132578874
 GameObject:
   m_ObjectHideFlags: 0
@@ -2274,7 +2644,8 @@ GameObject:
   - component: {fileID: 132578877}
   - component: {fileID: 132578876}
   - component: {fileID: 132578875}
-  m_Layer: 0
+  - component: {fileID: 132578878}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_02_Orange (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2351,8 +2722,30 @@ Transform:
   m_LocalScale: {x: 119.33455, y: 119.33458, z: 119.33459}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: 113.687}
+--- !u!64 &132578878
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 132578874}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 5270587515544080718, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &132786070
 GameObject:
   m_ObjectHideFlags: 0
@@ -2364,7 +2757,8 @@ GameObject:
   - component: {fileID: 132786073}
   - component: {fileID: 132786072}
   - component: {fileID: 132786071}
-  m_Layer: 0
+  - component: {fileID: 132786074}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Blue (8)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2438,11 +2832,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.28038913, y: 0.6517929, z: 0.6501638, w: -0.27172595}
   m_LocalPosition: {x: -10.48, y: 4.17, z: 21.29}
-  m_LocalScale: {x: 110.726295, y: 110.72631, z: 110.72631}
+  m_LocalScale: {x: 110.72631, y: 110.72631, z: 110.72631}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &132786074
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 132786070}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 3267404595893038629, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!43 &140738970
 Mesh:
   m_ObjectHideFlags: 0
@@ -3098,6 +3514,10 @@ PrefabInstance:
       value: Rock (19)
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -3126,7 +3546,8 @@ GameObject:
   - component: {fileID: 223733581}
   - component: {fileID: 223733580}
   - component: {fileID: 223733579}
-  m_Layer: 0
+  - component: {fileID: 223733582}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Yellow (11)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3200,11 +3621,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.34489244, y: 0.617292, z: 0.6172919, w: 0.34489217}
   m_LocalPosition: {x: -17.95, y: 1.5, z: -11.36}
-  m_LocalScale: {x: 119.33456, y: 119.33456, z: 119.33456}
+  m_LocalScale: {x: 119.33456, y: 119.33455, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: -238.386}
+--- !u!64 &223733582
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 223733578}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -494315997655246205, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &227207953
 GameObject:
   m_ObjectHideFlags: 0
@@ -3216,7 +3659,8 @@ GameObject:
   - component: {fileID: 227207956}
   - component: {fileID: 227207955}
   - component: {fileID: 227207954}
-  m_Layer: 0
+  - component: {fileID: 227207957}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Yellow (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3293,8 +3737,30 @@ Transform:
   m_LocalScale: {x: 119.33456, y: 119.33456, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &227207957
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 227207953}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -494315997655246205, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &303696232
 GameObject:
   m_ObjectHideFlags: 0
@@ -3309,7 +3775,7 @@ GameObject:
   - component: {fileID: 303696235}
   - component: {fileID: 303696234}
   - component: {fileID: 303696233}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: PolyShape (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4435,12 +4901,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 303696232}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 22.31, y: -1, z: -12.25}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &316330910
 GameObject:
@@ -4453,7 +4919,8 @@ GameObject:
   - component: {fileID: 316330913}
   - component: {fileID: 316330912}
   - component: {fileID: 316330911}
-  m_Layer: 0
+  - component: {fileID: 316330914}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_02_Yellow (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4527,11 +4994,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.5432989, y: -0.45257774, z: -0.4525777, w: 0.5432985}
   m_LocalPosition: {x: -6.8, y: 1.8900001, z: -16.1}
-  m_LocalScale: {x: 119.33455, y: 119.33455, z: 119.33456}
+  m_LocalScale: {x: 119.33454, y: 119.33455, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: -79.59}
+--- !u!64 &316330914
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 316330910}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1980196398115357578, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &332226865
 GameObject:
   m_ObjectHideFlags: 0
@@ -4543,7 +5032,8 @@ GameObject:
   - component: {fileID: 332226868}
   - component: {fileID: 332226867}
   - component: {fileID: 332226866}
-  m_Layer: 0
+  - component: {fileID: 332226869}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_01_Orange (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4620,8 +5110,30 @@ Transform:
   m_LocalScale: {x: 119.33455, y: 119.33458, z: 119.33459}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: 165.453}
+--- !u!64 &332226869
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 332226865}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -6775281492925047525, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &339996773
 GameObject:
   m_ObjectHideFlags: 0
@@ -4633,7 +5145,8 @@ GameObject:
   - component: {fileID: 339996776}
   - component: {fileID: 339996775}
   - component: {fileID: 339996774}
-  m_Layer: 0
+  - component: {fileID: 339996777}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Orange (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4710,8 +5223,168 @@ Transform:
   m_LocalScale: {x: 119.33454, y: 119.33455, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: 6.216}
+--- !u!64 &339996777
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 339996773}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -8952922970426836117, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
+--- !u!1 &362553968
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 362553969}
+  m_Layer: 0
+  m_Name: Map
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &362553969
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 362553968}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1491446914}
+  - {fileID: 1284423374}
+  - {fileID: 1762105536}
+  - {fileID: 1997119046}
+  - {fileID: 798080597}
+  - {fileID: 1604972443}
+  - {fileID: 2025661737}
+  - {fileID: 803562826}
+  - {fileID: 902928999}
+  - {fileID: 991075922}
+  - {fileID: 881020382}
+  - {fileID: 1776985818}
+  - {fileID: 120916467}
+  - {fileID: 881254199}
+  - {fileID: 1995751660}
+  - {fileID: 1061825755}
+  - {fileID: 98932527}
+  - {fileID: 873815529}
+  - {fileID: 303696238}
+  - {fileID: 2091288671}
+  - {fileID: 991527275}
+  - {fileID: 501616630}
+  - {fileID: 1357656681}
+  - {fileID: 3805147331173956026}
+  - {fileID: 85314269}
+  - {fileID: 132786073}
+  - {fileID: 522434169}
+  - {fileID: 1928480904}
+  - {fileID: 491766718}
+  - {fileID: 1124825930}
+  - {fileID: 396317812}
+  - {fileID: 1254400736}
+  - {fileID: 571445946}
+  - {fileID: 430550315}
+  - {fileID: 546277228}
+  - {fileID: 1738163331}
+  - {fileID: 8956680308979411873}
+  - {fileID: 659241992}
+  - {fileID: 8673977764109517690}
+  - {fileID: 5542102195865182298}
+  - {fileID: 4518846594984670608}
+  - {fileID: 697209104}
+  - {fileID: 991586095}
+  - {fileID: 819034510}
+  - {fileID: 1625764227}
+  - {fileID: 8718774299530630408}
+  - {fileID: 132578877}
+  - {fileID: 1820319544}
+  - {fileID: 339996776}
+  - {fileID: 1103026125}
+  - {fileID: 1250180817}
+  - {fileID: 332226868}
+  - {fileID: 1985245074}
+  - {fileID: 1618831768}
+  - {fileID: 759072222}
+  - {fileID: 77347851}
+  - {fileID: 127018419}
+  - {fileID: 5343186458451131911}
+  - {fileID: 7368723531793128581}
+  - {fileID: 2037937073}
+  - {fileID: 2100692769}
+  - {fileID: 1209803509}
+  - {fileID: 2083513441}
+  - {fileID: 1401240430}
+  - {fileID: 520442719}
+  - {fileID: 867235562}
+  - {fileID: 1326274135}
+  - {fileID: 847160714}
+  - {fileID: 787286321333791419}
+  - {fileID: 752887953}
+  - {fileID: 1095156438}
+  - {fileID: 612131558}
+  - {fileID: 1127350088}
+  - {fileID: 1132845519}
+  - {fileID: 2094281880672991104}
+  - {fileID: 3888102225192601015}
+  - {fileID: 1862360007}
+  - {fileID: 1829848962}
+  - {fileID: 480482038}
+  - {fileID: 450285538}
+  - {fileID: 1342849805}
+  - {fileID: 783019296}
+  - {fileID: 1297704270}
+  - {fileID: 1872015431}
+  - {fileID: 687523001}
+  - {fileID: 1884448896}
+  - {fileID: 223733581}
+  - {fileID: 11067432}
+  - {fileID: 1512065558}
+  - {fileID: 815381612}
+  - {fileID: 1225297696}
+  - {fileID: 227207956}
+  - {fileID: 633987933}
+  - {fileID: 440171162}
+  - {fileID: 316330913}
+  - {fileID: 370659224}
+  - {fileID: 2076741709}
+  - {fileID: 461536666}
+  - {fileID: 541190280}
+  - {fileID: 1903671139}
+  - {fileID: 1544426218}
+  - {fileID: 771045265}
+  - {fileID: 1864389207}
+  - {fileID: 684268668}
+  - {fileID: 821085740}
+  - {fileID: 756530784}
+  - {fileID: 1078567996}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &370659221
 GameObject:
   m_ObjectHideFlags: 0
@@ -4723,7 +5396,8 @@ GameObject:
   - component: {fileID: 370659224}
   - component: {fileID: 370659223}
   - component: {fileID: 370659222}
-  m_Layer: 0
+  - component: {fileID: 370659225}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_02_Yellow (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4797,11 +5471,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.5432989, y: -0.45257774, z: -0.4525777, w: 0.5432985}
   m_LocalPosition: {x: -10.78, y: 1.8900001, z: -13}
-  m_LocalScale: {x: 119.33455, y: 119.33455, z: 119.33456}
+  m_LocalScale: {x: 119.33454, y: 119.33455, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: -79.59}
+--- !u!64 &370659225
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 370659221}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1980196398115357578, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!43 &375316555
 Mesh:
   m_ObjectHideFlags: 0
@@ -4991,7 +5687,8 @@ GameObject:
   - component: {fileID: 396317812}
   - component: {fileID: 396317811}
   - component: {fileID: 396317810}
-  m_Layer: 0
+  - component: {fileID: 396317813}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_01_Blue_ (11)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5065,11 +5762,64 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.5319287, y: 0.4704973, z: 0.44468638, w: 0.5458371}
   m_LocalPosition: {x: -3.225072, y: 4.24419, z: 20.220797}
-  m_LocalScale: {x: 110.72632, y: 110.72629, z: 110.72631}
+  m_LocalScale: {x: 110.72632, y: 110.72628, z: 110.72631}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -87.624, y: -257.982, z: -21.345}
+--- !u!64 &396317813
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 396317809}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -4508020547389175349, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
+--- !u!1 &423422287
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 423422288}
+  m_Layer: 0
+  m_Name: WeaponMountPointLeft
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &423422288
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 423422287}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.812, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2121925347}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &430550312
 GameObject:
   m_ObjectHideFlags: 0
@@ -5081,7 +5831,8 @@ GameObject:
   - component: {fileID: 430550315}
   - component: {fileID: 430550314}
   - component: {fileID: 430550313}
-  m_Layer: 0
+  - component: {fileID: 430550316}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_01_Blue_ (7)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5155,11 +5906,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.26206395, y: 0.6656818, z: 0.6462802, w: -0.26554123}
   m_LocalPosition: {x: -14.116556, y: 4.4728513, z: 18.343235}
-  m_LocalScale: {x: 110.72632, y: 110.72629, z: 110.72631}
+  m_LocalScale: {x: 110.72632, y: 110.72627, z: 110.7263}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &430550316
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 430550312}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -4508020547389175349, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!43 &438207081
 Mesh:
   m_ObjectHideFlags: 0
@@ -5349,7 +6122,8 @@ GameObject:
   - component: {fileID: 440171162}
   - component: {fileID: 440171161}
   - component: {fileID: 440171160}
-  m_Layer: 0
+  - component: {fileID: 440171163}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_02_Yellow (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5423,11 +6197,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.5432989, y: -0.45257774, z: -0.4525777, w: 0.5432985}
   m_LocalPosition: {x: -7.15, y: 1.8900001, z: -18.01}
-  m_LocalScale: {x: 119.33455, y: 119.33455, z: 119.33456}
+  m_LocalScale: {x: 119.33454, y: 119.33455, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: -79.59}
+--- !u!64 &440171163
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 440171159}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1980196398115357578, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &450285535
 GameObject:
   m_ObjectHideFlags: 0
@@ -5439,7 +6235,8 @@ GameObject:
   - component: {fileID: 450285538}
   - component: {fileID: 450285537}
   - component: {fileID: 450285536}
-  m_Layer: 0
+  - component: {fileID: 450285539}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Yellow (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5516,8 +6313,30 @@ Transform:
   m_LocalScale: {x: 119.33456, y: 119.33456, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &450285539
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 450285535}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -494315997655246205, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &461536663
 GameObject:
   m_ObjectHideFlags: 0
@@ -5529,7 +6348,8 @@ GameObject:
   - component: {fileID: 461536666}
   - component: {fileID: 461536665}
   - component: {fileID: 461536664}
-  m_Layer: 0
+  - component: {fileID: 461536667}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_02_Yellow (9)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5603,11 +6423,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.5432989, y: -0.45257774, z: -0.4525777, w: 0.5432985}
   m_LocalPosition: {x: -12.64, y: 1.8900001, z: -13.34}
-  m_LocalScale: {x: 119.33455, y: 119.33455, z: 119.33456}
+  m_LocalScale: {x: 119.33454, y: 119.33455, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: -79.59}
+--- !u!64 &461536667
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 461536663}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1980196398115357578, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &480482035
 GameObject:
   m_ObjectHideFlags: 0
@@ -5619,7 +6461,8 @@ GameObject:
   - component: {fileID: 480482038}
   - component: {fileID: 480482037}
   - component: {fileID: 480482036}
-  m_Layer: 0
+  - component: {fileID: 480482039}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Yellow (13)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5696,8 +6539,30 @@ Transform:
   m_LocalScale: {x: 119.33456, y: 119.33456, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &480482039
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 480482035}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -494315997655246205, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &491766715
 GameObject:
   m_ObjectHideFlags: 0
@@ -5709,7 +6574,8 @@ GameObject:
   - component: {fileID: 491766718}
   - component: {fileID: 491766717}
   - component: {fileID: 491766716}
-  m_Layer: 0
+  - component: {fileID: 491766719}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Blue (9)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5783,11 +6649,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.52966666, y: 0.4721285, z: 0.4633948, w: 0.5308609}
   m_LocalPosition: {x: -12.14, y: 4.17, z: 19.19}
-  m_LocalScale: {x: 110.726295, y: 110.72631, z: 110.72631}
+  m_LocalScale: {x: 110.72629, y: 110.72631, z: 110.72632}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90.714, y: -56.369995, z: -220.797}
+--- !u!64 &491766719
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 491766715}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 3267404595893038629, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &501616624
 GameObject:
   m_ObjectHideFlags: 0
@@ -5802,7 +6690,7 @@ GameObject:
   - component: {fileID: 501616627}
   - component: {fileID: 501616626}
   - component: {fileID: 501616625}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: PolyShape (7)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6704,12 +7592,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 501616624}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.1290108, y: -0.9999997, z: -20.867495}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 1.1290108, y: -1, z: -20.867495}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!43 &502484857
 Mesh:
@@ -6930,7 +7818,8 @@ GameObject:
   - component: {fileID: 520442719}
   - component: {fileID: 520442718}
   - component: {fileID: 520442717}
-  m_Layer: 0
+  - component: {fileID: 520442720}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Blue (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7004,11 +7893,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.6651465, y: -0.24704693, z: -0.23847716, w: -0.66308117}
   m_LocalPosition: {x: 5.647542, y: 0.80286384, z: -4.643792}
-  m_LocalScale: {x: 110.726295, y: 110.72631, z: 110.72631}
+  m_LocalScale: {x: 110.726295, y: 110.72631, z: 110.72632}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90.714, y: -56.369995, z: 96.529}
+--- !u!64 &520442720
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 520442716}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 3267404595893038629, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &522434166
 GameObject:
   m_ObjectHideFlags: 0
@@ -7020,7 +7931,8 @@ GameObject:
   - component: {fileID: 522434169}
   - component: {fileID: 522434168}
   - component: {fileID: 522434167}
-  m_Layer: 0
+  - component: {fileID: 522434170}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_01_Blue_ (9)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7094,11 +8006,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.5319287, y: 0.4704973, z: 0.44468638, w: 0.5458371}
   m_LocalPosition: {x: -7.4587383, y: 4.408018, z: 19.359962}
-  m_LocalScale: {x: 110.72632, y: 110.72629, z: 110.72631}
+  m_LocalScale: {x: 110.72632, y: 110.72628, z: 110.72631}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -87.624, y: -257.982, z: -21.345}
+--- !u!64 &522434170
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 522434166}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -4508020547389175349, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1001 &529861935
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7152,6 +8086,10 @@ PrefabInstance:
       value: Rock (2)
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -7180,7 +8118,8 @@ GameObject:
   - component: {fileID: 541190280}
   - component: {fileID: 541190279}
   - component: {fileID: 541190278}
-  m_Layer: 0
+  - component: {fileID: 541190281}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Yellow (14)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7257,8 +8196,30 @@ Transform:
   m_LocalScale: {x: 119.33456, y: 119.33456, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &541190281
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 541190277}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -494315997655246205, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &546277225
 GameObject:
   m_ObjectHideFlags: 0
@@ -7270,7 +8231,8 @@ GameObject:
   - component: {fileID: 546277228}
   - component: {fileID: 546277227}
   - component: {fileID: 546277226}
-  m_Layer: 0
+  - component: {fileID: 546277229}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_01_Blue_ (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7344,11 +8306,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.26206395, y: 0.6656818, z: 0.6462802, w: -0.26554123}
   m_LocalPosition: {x: -16.72, y: 4.58, z: 18.03}
-  m_LocalScale: {x: 110.72632, y: 110.72629, z: 110.72631}
+  m_LocalScale: {x: 110.72632, y: 110.72627, z: 110.7263}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &546277229
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 546277225}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -4508020547389175349, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1001 &551874017
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7408,6 +8392,10 @@ PrefabInstance:
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_Name
       value: Rock (12)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -7488,6 +8476,10 @@ PrefabInstance:
       value: Rock (8)
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -7516,7 +8508,8 @@ GameObject:
   - component: {fileID: 571445946}
   - component: {fileID: 571445945}
   - component: {fileID: 571445944}
-  m_Layer: 0
+  - component: {fileID: 571445947}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_01_Blue_ (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7590,11 +8583,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.26206395, y: 0.6656818, z: 0.6462802, w: -0.26554123}
   m_LocalPosition: {x: -13.566557, y: 4.552851, z: 21.303234}
-  m_LocalScale: {x: 110.72632, y: 110.72629, z: 110.72631}
+  m_LocalScale: {x: 110.72632, y: 110.72627, z: 110.7263}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &571445947
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 571445943}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -4508020547389175349, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!43 &576276108
 Mesh:
   m_ObjectHideFlags: 0
@@ -7784,7 +8799,8 @@ GameObject:
   - component: {fileID: 612131558}
   - component: {fileID: 612131557}
   - component: {fileID: 612131556}
-  m_Layer: 0
+  - component: {fileID: 612131559}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Green (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7858,11 +8874,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.52008736, y: -0.47907126, z: -0.47907203, w: 0.52008647}
   m_LocalPosition: {x: 12.575, y: 7.34, z: -19.295}
-  m_LocalScale: {x: 119.33458, y: 119.33458, z: 119.33459}
+  m_LocalScale: {x: 119.33457, y: 119.33457, z: 119.33459}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &612131559
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 612131555}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -5530839017816180272, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &633987930
 GameObject:
   m_ObjectHideFlags: 0
@@ -7874,7 +8912,8 @@ GameObject:
   - component: {fileID: 633987933}
   - component: {fileID: 633987932}
   - component: {fileID: 633987931}
-  m_Layer: 0
+  - component: {fileID: 633987934}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Yellow (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7948,11 +8987,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.18366571, y: 0.6828375, z: 0.68283707, w: -0.18366677}
   m_LocalPosition: {x: -4.54, y: 1.5, z: -17.73}
-  m_LocalScale: {x: 119.33456, y: 119.33456, z: 119.33456}
+  m_LocalScale: {x: 119.334564, y: 119.33456, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: -149.89}
+--- !u!64 &633987934
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 633987930}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -494315997655246205, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1001 &643645359
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8010,6 +9071,10 @@ PrefabInstance:
       value: Rock (9)
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -8038,7 +9103,8 @@ GameObject:
   - component: {fileID: 659241992}
   - component: {fileID: 659241991}
   - component: {fileID: 659241990}
-  m_Layer: 0
+  - component: {fileID: 659241993}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_01_Green (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8110,13 +9176,35 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 659241989}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.70710695, y: -0, z: 0, w: 0.7071066}
+  m_LocalRotation: {x: -0.70710695, y: -0, z: -0, w: 0.7071066}
   m_LocalPosition: {x: 15.633, y: 7.76, z: -19.54}
   m_LocalScale: {x: 119.33456, y: 119.33454, z: 119.33454}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &659241993
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 659241989}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 7070221899173518630, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &684268665
 GameObject:
   m_ObjectHideFlags: 0
@@ -8128,7 +9216,8 @@ GameObject:
   - component: {fileID: 684268668}
   - component: {fileID: 684268667}
   - component: {fileID: 684268666}
-  m_Layer: 0
+  - component: {fileID: 684268669}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_02_Yellow (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8202,11 +9291,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.5432989, y: -0.45257774, z: -0.4525777, w: 0.5432985}
   m_LocalPosition: {x: -11.91, y: 1.8900001, z: -19.39}
-  m_LocalScale: {x: 119.33455, y: 119.33455, z: 119.33456}
+  m_LocalScale: {x: 119.33454, y: 119.33455, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: -79.59}
+--- !u!64 &684268669
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 684268665}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1980196398115357578, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &687522998
 GameObject:
   m_ObjectHideFlags: 0
@@ -8218,7 +9329,8 @@ GameObject:
   - component: {fileID: 687523001}
   - component: {fileID: 687523000}
   - component: {fileID: 687522999}
-  m_Layer: 0
+  - component: {fileID: 687523002}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Yellow (8)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8292,11 +9404,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.48239577, y: 0.51700526, z: 0.51700526, w: 0.4823955}
   m_LocalPosition: {x: -13.86, y: 1.5, z: -17.32}
-  m_LocalScale: {x: 119.33456, y: 119.33456, z: 119.33456}
+  m_LocalScale: {x: 119.334564, y: 119.334564, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: -266.033}
+--- !u!64 &687523002
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 687522998}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -494315997655246205, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &697209101
 GameObject:
   m_ObjectHideFlags: 0
@@ -8308,7 +9442,8 @@ GameObject:
   - component: {fileID: 697209104}
   - component: {fileID: 697209103}
   - component: {fileID: 697209102}
-  m_Layer: 0
+  - component: {fileID: 697209105}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_01_Green (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8380,13 +9515,138 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 697209101}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.70710695, y: -0, z: 0, w: 0.7071066}
+  m_LocalRotation: {x: -0.70710695, y: -0, z: -0, w: 0.7071066}
   m_LocalPosition: {x: 3.67, y: 1.6300001, z: 0.69}
   m_LocalScale: {x: 119.33456, y: 119.33454, z: 119.33454}
   m_ConstrainProportionsScale: 0
   m_Children: []
+  m_Father: {fileID: 362553969}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &697209105
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 697209101}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 7070221899173518630, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
+--- !u!1 &703476695
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 703476699}
+  - component: {fileID: 703476698}
+  - component: {fileID: 703476697}
+  - component: {fileID: 703476696}
+  m_Layer: 5
+  m_Name: Canvas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &703476696
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 703476695}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.GraphicRaycaster
+  m_IgnoreReversedGraphics: 1
+  m_BlockingObjects: 0
+  m_BlockingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!114 &703476697
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 703476695}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
+  m_UiScaleMode: 0
+  m_ReferencePixelsPerUnit: 100
+  m_ScaleFactor: 1
+  m_ReferenceResolution: {x: 800, y: 600}
+  m_ScreenMatchMode: 0
+  m_MatchWidthOrHeight: 0
+  m_PhysicalUnit: 3
+  m_FallbackScreenDPI: 96
+  m_DefaultSpriteDPI: 96
+  m_DynamicPixelsPerUnit: 1
+  m_PresetInfoIsWorld: 0
+--- !u!223 &703476698
+Canvas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 703476695}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_RenderMode: 0
+  m_Camera: {fileID: 0}
+  m_PlaneDistance: 100
+  m_PixelPerfect: 0
+  m_ReceivesEvents: 1
+  m_OverrideSorting: 0
+  m_OverridePixelPerfect: 0
+  m_SortingBucketNormalizedSize: 0
+  m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
+  m_AdditionalShaderChannelsFlag: 25
+  m_UpdateRectTransformForStandalone: 0
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+  m_TargetDisplay: 0
+--- !u!224 &703476699
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 703476695}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0, y: 0, z: 0}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1303695515}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 0}
 --- !u!1001 &718736358
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8446,6 +9706,10 @@ PrefabInstance:
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_Name
       value: Rock (10)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -8704,6 +9968,10 @@ PrefabInstance:
       value: Rock (7)
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -8732,7 +10000,8 @@ GameObject:
   - component: {fileID: 752887953}
   - component: {fileID: 752887952}
   - component: {fileID: 752887951}
-  m_Layer: 0
+  - component: {fileID: 752887954}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Green (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8806,11 +10075,38 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.52008736, y: -0.47907126, z: -0.47907203, w: 0.52008647}
   m_LocalPosition: {x: 15.16, y: 7.34, z: -12.98}
-  m_LocalScale: {x: 119.33458, y: 119.33458, z: 119.33459}
+  m_LocalScale: {x: 119.33457, y: 119.33457, z: 119.33459}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &752887954
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 752887950}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -5530839017816180272, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
+--- !u!4 &756530784 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 7820a624b026675bda4dee3bca24d452, type: 3}
+  m_PrefabInstance: {fileID: 1674834774}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &759072219
 GameObject:
   m_ObjectHideFlags: 0
@@ -8822,7 +10118,8 @@ GameObject:
   - component: {fileID: 759072222}
   - component: {fileID: 759072221}
   - component: {fileID: 759072220}
-  m_Layer: 0
+  - component: {fileID: 759072223}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Orange (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8896,11 +10193,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.5267539, y: -0.4717313, z: -0.47173208, w: 0.526753}
   m_LocalPosition: {x: 2.018868, y: 1.5106702, z: -0.8876989}
-  m_LocalScale: {x: 119.33454, y: 119.33455, z: 119.33456}
+  m_LocalScale: {x: 119.33455, y: 119.33455, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &759072223
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 759072219}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -8952922970426836117, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &771045262
 GameObject:
   m_ObjectHideFlags: 0
@@ -8912,7 +10231,8 @@ GameObject:
   - component: {fileID: 771045265}
   - component: {fileID: 771045264}
   - component: {fileID: 771045263}
-  m_Layer: 0
+  - component: {fileID: 771045266}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_02_Yellow (10)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8986,11 +10306,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.5432989, y: -0.45257774, z: -0.4525777, w: 0.5432985}
   m_LocalPosition: {x: -16.27, y: 1.8900001, z: -10.43}
-  m_LocalScale: {x: 119.33455, y: 119.33455, z: 119.33456}
+  m_LocalScale: {x: 119.33454, y: 119.33455, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: -79.59}
+--- !u!64 &771045266
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 771045262}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1980196398115357578, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &783019293
 GameObject:
   m_ObjectHideFlags: 0
@@ -9002,7 +10344,8 @@ GameObject:
   - component: {fileID: 783019296}
   - component: {fileID: 783019295}
   - component: {fileID: 783019294}
-  m_Layer: 0
+  - component: {fileID: 783019297}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Yellow (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9079,8 +10422,30 @@ Transform:
   m_LocalScale: {x: 119.33456, y: 119.33456, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &783019297
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 783019293}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -494315997655246205, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!43 &793502543
 Mesh:
   m_ObjectHideFlags: 0
@@ -9273,7 +10638,7 @@ GameObject:
   - component: {fileID: 798080594}
   - component: {fileID: 798080593}
   - component: {fileID: 798080592}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Plane (8)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10521,12 +11886,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 798080591}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -16, y: -1, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &803562820
 GameObject:
@@ -10542,7 +11907,7 @@ GameObject:
   - component: {fileID: 803562823}
   - component: {fileID: 803562822}
   - component: {fileID: 803562821}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Plane (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11790,12 +13155,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 803562820}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -16, y: -1, z: -16}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &815381609
 GameObject:
@@ -11808,7 +13173,8 @@ GameObject:
   - component: {fileID: 815381612}
   - component: {fileID: 815381611}
   - component: {fileID: 815381610}
-  m_Layer: 0
+  - component: {fileID: 815381613}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_01_Yellow (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11882,11 +13248,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.6864953, y: -0.16948274, z: -0.1694828, w: 0.686495}
   m_LocalPosition: {x: -9.67, y: 1.8699999, z: -18.35}
-  m_LocalScale: {x: 119.33455, y: 119.33455, z: 119.33456}
+  m_LocalScale: {x: 119.33453, y: 119.33453, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &815381613
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 815381609}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -2551146225985865456, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &819034507
 GameObject:
   m_ObjectHideFlags: 0
@@ -11898,7 +13286,8 @@ GameObject:
   - component: {fileID: 819034510}
   - component: {fileID: 819034509}
   - component: {fileID: 819034508}
-  m_Layer: 0
+  - component: {fileID: 819034511}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Green (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11972,11 +13361,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.52008736, y: -0.47907126, z: -0.47907203, w: 0.52008647}
   m_LocalPosition: {x: 6.2039995, y: 1.2110491, z: 0.5539999}
-  m_LocalScale: {x: 119.33458, y: 119.33458, z: 119.33459}
+  m_LocalScale: {x: 119.33457, y: 119.33457, z: 119.33459}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &819034511
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 819034507}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -5530839017816180272, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &821085737
 GameObject:
   m_ObjectHideFlags: 0
@@ -11988,7 +13399,8 @@ GameObject:
   - component: {fileID: 821085740}
   - component: {fileID: 821085739}
   - component: {fileID: 821085738}
-  m_Layer: 0
+  - component: {fileID: 821085741}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_01_Yellow (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12062,11 +13474,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.5432989, y: -0.45257774, z: -0.4525777, w: 0.5432985}
   m_LocalPosition: {x: -9.331968, y: 1.8699989, z: -16.483107}
-  m_LocalScale: {x: 119.33455, y: 119.33455, z: 119.33456}
+  m_LocalScale: {x: 119.33454, y: 119.33455, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: -79.59}
+--- !u!64 &821085741
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 821085737}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -2551146225985865456, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1001 &826771153
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -12128,6 +13562,10 @@ PrefabInstance:
       value: Rock (11)
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -12145,6 +13583,90 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4394719980680197349, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
   m_PrefabInstance: {fileID: 826771153}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &838903360
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 493692403591111571, guid: 9e115809f9331727cb7e9cbe42dd3661, type: 3}
+      propertyPath: leftMountPoint
+      value: 
+      objectReference: {fileID: 423422288}
+    - target: {fileID: 493692403591111571, guid: 9e115809f9331727cb7e9cbe42dd3661, type: 3}
+      propertyPath: ammoCounterLeft
+      value: 
+      objectReference: {fileID: 98639440}
+    - target: {fileID: 493692403591111571, guid: 9e115809f9331727cb7e9cbe42dd3661, type: 3}
+      propertyPath: ammoCounterRight
+      value: 
+      objectReference: {fileID: 15317207}
+    - target: {fileID: 1150151685158942069, guid: 9e115809f9331727cb7e9cbe42dd3661, type: 3}
+      propertyPath: m_Name
+      value: WeaponMountPointRight
+      objectReference: {fileID: 0}
+    - target: {fileID: 2476094461513794983, guid: 9e115809f9331727cb7e9cbe42dd3661, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.227
+      objectReference: {fileID: 0}
+    - target: {fileID: 2476094461513794983, guid: 9e115809f9331727cb7e9cbe42dd3661, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.552
+      objectReference: {fileID: 0}
+    - target: {fileID: 3401255909896976365, guid: 9e115809f9331727cb7e9cbe42dd3661, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 12.84
+      objectReference: {fileID: 0}
+    - target: {fileID: 3401255909896976365, guid: 9e115809f9331727cb7e9cbe42dd3661, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.46
+      objectReference: {fileID: 0}
+    - target: {fileID: 3401255909896976365, guid: 9e115809f9331727cb7e9cbe42dd3661, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 5.182841
+      objectReference: {fileID: 0}
+    - target: {fileID: 3401255909896976365, guid: 9e115809f9331727cb7e9cbe42dd3661, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3401255909896976365, guid: 9e115809f9331727cb7e9cbe42dd3661, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3401255909896976365, guid: 9e115809f9331727cb7e9cbe42dd3661, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3401255909896976365, guid: 9e115809f9331727cb7e9cbe42dd3661, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3401255909896976365, guid: 9e115809f9331727cb7e9cbe42dd3661, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3401255909896976365, guid: 9e115809f9331727cb7e9cbe42dd3661, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3401255909896976365, guid: 9e115809f9331727cb7e9cbe42dd3661, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9179139255179301723, guid: 9e115809f9331727cb7e9cbe42dd3661, type: 3}
+      propertyPath: m_Name
+      value: Player
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 2476094461513794983, guid: 9e115809f9331727cb7e9cbe42dd3661, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 423422288}
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9e115809f9331727cb7e9cbe42dd3661, type: 3}
 --- !u!1 &847160711
 GameObject:
   m_ObjectHideFlags: 0
@@ -12156,7 +13678,8 @@ GameObject:
   - component: {fileID: 847160714}
   - component: {fileID: 847160713}
   - component: {fileID: 847160712}
-  m_Layer: 0
+  - component: {fileID: 847160715}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Blue (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12230,11 +13753,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.28038913, y: 0.6517929, z: 0.6501638, w: -0.27172595}
   m_LocalPosition: {x: -19.9, y: 4.24, z: 15.22}
-  m_LocalScale: {x: 110.726295, y: 110.72631, z: 110.72631}
+  m_LocalScale: {x: 110.72631, y: 110.72631, z: 110.72631}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &847160715
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 847160711}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 3267404595893038629, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &867235559
 GameObject:
   m_ObjectHideFlags: 0
@@ -12246,7 +13791,8 @@ GameObject:
   - component: {fileID: 867235562}
   - component: {fileID: 867235561}
   - component: {fileID: 867235560}
-  m_Layer: 0
+  - component: {fileID: 867235563}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_01_Blue_ (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12320,11 +13866,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.6598903, y: 0.23331355, z: 0.23609418, w: -0.67406917}
   m_LocalPosition: {x: 1.2745051, y: 1.274756, z: 4.1457453}
-  m_LocalScale: {x: 110.72632, y: 110.72629, z: 110.72631}
+  m_LocalScale: {x: 110.72632, y: 110.726295, z: 110.7263}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -88.83, y: -8.291, z: -30.482}
+--- !u!64 &867235563
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 867235559}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -4508020547389175349, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &873815523
 GameObject:
   m_ObjectHideFlags: 0
@@ -12339,7 +13907,7 @@ GameObject:
   - component: {fileID: 873815526}
   - component: {fileID: 873815525}
   - component: {fileID: 873815524}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Cube (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12677,10 +14245,10 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.04094701, z: -0, w: 0.99916136}
   m_LocalPosition: {x: 8.375, y: 1.4995999, z: 23.005}
-  m_LocalScale: {x: 1, y: 0.9990919, z: 1.0182995}
+  m_LocalScale: {x: 1, y: 0.9990919, z: 1.0182996}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 4.693, z: 0}
 --- !u!1 &881020376
 GameObject:
@@ -12696,7 +14264,7 @@ GameObject:
   - component: {fileID: 881020379}
   - component: {fileID: 881020378}
   - component: {fileID: 881020377}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: PolyShape (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13603,7 +15171,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 87.299, z: 0}
 --- !u!1 &881254193
 GameObject:
@@ -13619,7 +15187,7 @@ GameObject:
   - component: {fileID: 881254196}
   - component: {fileID: 881254195}
   - component: {fileID: 881254194}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: PolyShape (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14143,12 +15711,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 881254193}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -24.791525, y: -1.0000001, z: 3.770923}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -24.791525, y: -1, z: 3.770923}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &902928993
 GameObject:
@@ -14164,7 +15732,7 @@ GameObject:
   - component: {fileID: 902928996}
   - component: {fileID: 902928995}
   - component: {fileID: 902928994}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Plane (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15412,12 +16980,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 902928993}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 16, y: -1, z: -16}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &991075916
 GameObject:
@@ -15433,7 +17001,7 @@ GameObject:
   - component: {fileID: 991075919}
   - component: {fileID: 991075918}
   - component: {fileID: 991075917}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: PolyShape
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16335,12 +17903,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 991075916}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 23.958176, y: -0.9999998, z: -21.570007}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 23.958176, y: -1, z: -21.570007}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &991527274
 GameObject:
@@ -16351,7 +17919,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 991527275}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Rocks
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16366,7 +17934,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 991527274}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 9.130948, y: -0.899, z: -14.202222}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -16395,7 +17963,7 @@ Transform:
   - {fileID: 12053463}
   - {fileID: 1487684386}
   - {fileID: 1765515444}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &991586092
 GameObject:
@@ -16408,7 +17976,8 @@ GameObject:
   - component: {fileID: 991586095}
   - component: {fileID: 991586094}
   - component: {fileID: 991586093}
-  m_Layer: 0
+  - component: {fileID: 991586096}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_02_Green (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16480,13 +18049,35 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 991586092}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.70710695, y: -0, z: 0, w: 0.7071066}
+  m_LocalRotation: {x: -0.70710695, y: -0, z: -0, w: 0.7071066}
   m_LocalPosition: {x: 6.5699997, y: 1.5760489, z: 1.9939995}
   m_LocalScale: {x: 119.33456, y: 119.33454, z: 119.33454}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &991586096
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 991586092}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 8301362671835970645, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!43 &991646321
 Mesh:
   m_ObjectHideFlags: 0
@@ -16756,6 +18347,10 @@ PrefabInstance:
       value: Rock (22)
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -17008,6 +18603,10 @@ PrefabInstance:
       value: Rock (5)
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -17039,7 +18638,7 @@ GameObject:
   - component: {fileID: 1061825752}
   - component: {fileID: 1061825751}
   - component: {fileID: 1061825750}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Cube (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17343,8 +18942,135 @@ Transform:
   m_LocalScale: {x: -1, y: 0.6788894, z: 3.8538482}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: -1.046, z: 0}
+--- !u!1 &1078567993
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1078567996}
+  - component: {fileID: 1078567995}
+  - component: {fileID: 1078567994}
+  m_Layer: 0
+  m_Name: Point Light
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1078567994
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1078567993}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &1078567995
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1078567993}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 2
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 1
+  m_Range: 10
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!4 &1078567996
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1078567993}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 15.644, y: -0.238, z: -16.482}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 362553969}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1095156435
 GameObject:
   m_ObjectHideFlags: 0
@@ -17356,7 +19082,8 @@ GameObject:
   - component: {fileID: 1095156438}
   - component: {fileID: 1095156437}
   - component: {fileID: 1095156436}
-  m_Layer: 0
+  - component: {fileID: 1095156439}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Green (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17430,11 +19157,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.52008736, y: -0.47907126, z: -0.47907203, w: 0.52008647}
   m_LocalPosition: {x: 20.09, y: 7.34, z: -16.47}
-  m_LocalScale: {x: 119.33458, y: 119.33458, z: 119.33459}
+  m_LocalScale: {x: 119.33457, y: 119.33457, z: 119.33459}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &1095156439
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1095156435}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -5530839017816180272, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1001 &1100133289
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17496,6 +19245,10 @@ PrefabInstance:
       value: Rock (15)
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -17524,7 +19277,8 @@ GameObject:
   - component: {fileID: 1103026125}
   - component: {fileID: 1103026124}
   - component: {fileID: 1103026123}
-  m_Layer: 0
+  - component: {fileID: 1103026126}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_01_Orange (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17598,11 +19352,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.50843084, y: 0.49142423, z: 0.49142388, w: 0.5084318}
   m_LocalPosition: {x: 12.526097, y: 3.879376, z: 22.30063}
-  m_LocalScale: {x: 119.33455, y: 119.33458, z: 119.33459}
+  m_LocalScale: {x: 119.33456, y: 119.33459, z: 119.33459}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: 88.051}
+--- !u!64 &1103026126
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1103026122}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -6775281492925047525, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &1124825927
 GameObject:
   m_ObjectHideFlags: 0
@@ -17614,7 +19390,8 @@ GameObject:
   - component: {fileID: 1124825930}
   - component: {fileID: 1124825929}
   - component: {fileID: 1124825928}
-  m_Layer: 0
+  - component: {fileID: 1124825931}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Blue (10)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17688,11 +19465,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.52966666, y: 0.4721285, z: 0.4633948, w: 0.5308609}
   m_LocalPosition: {x: -5.6912622, y: 3.931982, z: 22.090038}
-  m_LocalScale: {x: 110.726295, y: 110.72631, z: 110.72631}
+  m_LocalScale: {x: 110.72629, y: 110.72631, z: 110.72632}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90.714, y: -56.369995, z: -220.797}
+--- !u!64 &1124825931
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1124825927}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 3267404595893038629, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &1127350085
 GameObject:
   m_ObjectHideFlags: 0
@@ -17704,7 +19503,8 @@ GameObject:
   - component: {fileID: 1127350088}
   - component: {fileID: 1127350087}
   - component: {fileID: 1127350086}
-  m_Layer: 0
+  - component: {fileID: 1127350089}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Green (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17778,11 +19578,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.52008736, y: -0.47907126, z: -0.47907203, w: 0.52008647}
   m_LocalPosition: {x: 20.02, y: 7.34, z: -19.91}
-  m_LocalScale: {x: 119.33458, y: 119.33458, z: 119.33459}
+  m_LocalScale: {x: 119.33457, y: 119.33457, z: 119.33459}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &1127350089
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1127350085}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -5530839017816180272, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &1132845516
 GameObject:
   m_ObjectHideFlags: 0
@@ -17794,7 +19616,8 @@ GameObject:
   - component: {fileID: 1132845519}
   - component: {fileID: 1132845518}
   - component: {fileID: 1132845517}
-  m_Layer: 0
+  - component: {fileID: 1132845520}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Green (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17868,11 +19691,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.52008736, y: -0.47907126, z: -0.47907203, w: 0.52008647}
   m_LocalPosition: {x: 13.94, y: 7.34, z: -18.03}
-  m_LocalScale: {x: 119.33458, y: 119.33458, z: 119.33459}
+  m_LocalScale: {x: 119.33457, y: 119.33457, z: 119.33459}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &1132845520
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1132845516}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -5530839017816180272, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1001 &1145829407
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17924,6 +19769,10 @@ PrefabInstance:
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_Name
       value: Rock (13)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -18004,6 +19853,10 @@ PrefabInstance:
       value: Rock (20)
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -18032,7 +19885,8 @@ GameObject:
   - component: {fileID: 1209803509}
   - component: {fileID: 1209803508}
   - component: {fileID: 1209803507}
-  m_Layer: 0
+  - component: {fileID: 1209803510}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Blue (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18106,11 +19960,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.6747784, y: 0.21937682, z: 0.22481163, w: -0.66783816}
   m_LocalPosition: {x: 3, y: 0.9, z: 5.21}
-  m_LocalScale: {x: 110.726295, y: 110.72631, z: 110.72631}
+  m_LocalScale: {x: 110.72628, y: 110.72631, z: 110.72632}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90.714, y: -56.369995, z: 19.757996}
+--- !u!64 &1209803510
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1209803506}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 3267404595893038629, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &1225297693
 GameObject:
   m_ObjectHideFlags: 0
@@ -18122,7 +19998,8 @@ GameObject:
   - component: {fileID: 1225297696}
   - component: {fileID: 1225297695}
   - component: {fileID: 1225297694}
-  m_Layer: 0
+  - component: {fileID: 1225297697}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_02_Yellow (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18196,11 +20073,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.6864953, y: -0.16948274, z: -0.1694828, w: 0.686495}
   m_LocalPosition: {x: -7.46, y: 1.8900001, z: -19.92}
-  m_LocalScale: {x: 119.33455, y: 119.33455, z: 119.33456}
+  m_LocalScale: {x: 119.33453, y: 119.33453, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &1225297697
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1225297693}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1980196398115357578, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &1250180814
 GameObject:
   m_ObjectHideFlags: 0
@@ -18212,7 +20111,8 @@ GameObject:
   - component: {fileID: 1250180817}
   - component: {fileID: 1250180816}
   - component: {fileID: 1250180815}
-  m_Layer: 0
+  - component: {fileID: 1250180818}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_02_Orange (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18289,8 +20189,30 @@ Transform:
   m_LocalScale: {x: 119.33455, y: 119.33458, z: 119.33459}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: 165.453}
+--- !u!64 &1250180818
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1250180814}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 5270587515544080718, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &1254400733
 GameObject:
   m_ObjectHideFlags: 0
@@ -18302,7 +20224,8 @@ GameObject:
   - component: {fileID: 1254400736}
   - component: {fileID: 1254400735}
   - component: {fileID: 1254400734}
-  m_Layer: 0
+  - component: {fileID: 1254400737}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_01_Blue_ (10)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18376,11 +20299,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.5319287, y: 0.4704973, z: 0.44468638, w: 0.5458371}
   m_LocalPosition: {x: -1.01, y: 4.17, z: 22.26}
-  m_LocalScale: {x: 110.72632, y: 110.72629, z: 110.72631}
+  m_LocalScale: {x: 110.72632, y: 110.72628, z: 110.72631}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -87.624, y: -257.982, z: -21.345}
+--- !u!64 &1254400737
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1254400733}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -4508020547389175349, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!43 &1271279635
 Mesh:
   m_ObjectHideFlags: 0
@@ -18573,7 +20518,7 @@ GameObject:
   - component: {fileID: 1284423371}
   - component: {fileID: 1284423370}
   - component: {fileID: 1284423369}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Plane (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19821,12 +21766,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1284423368}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 16, y: -1, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1297541911
 GameObject:
@@ -19966,7 +21911,8 @@ GameObject:
   - component: {fileID: 1297704270}
   - component: {fileID: 1297704269}
   - component: {fileID: 1297704268}
-  m_Layer: 0
+  - component: {fileID: 1297704271}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Yellow (7)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20040,11 +21986,110 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.48239577, y: 0.51700526, z: 0.51700526, w: 0.4823955}
   m_LocalPosition: {x: -16.874153, y: 1.5, z: -19.235035}
-  m_LocalScale: {x: 119.33456, y: 119.33456, z: 119.33456}
+  m_LocalScale: {x: 119.334564, y: 119.334564, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: -266.033}
+--- !u!64 &1297704271
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1297704267}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -494315997655246205, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
+--- !u!1 &1303695514
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1303695515}
+  - component: {fileID: 1303695517}
+  - component: {fileID: 1303695516}
+  m_Layer: 5
+  m_Name: Hud
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1303695515
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1303695514}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 15317206}
+  - {fileID: 98639439}
+  m_Father: {fileID: 703476699}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1303695516
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1303695514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1303695517
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1303695514}
+  m_CullTransparentMesh: 1
 --- !u!1 &1326274132
 GameObject:
   m_ObjectHideFlags: 0
@@ -20056,7 +22101,8 @@ GameObject:
   - component: {fileID: 1326274135}
   - component: {fileID: 1326274134}
   - component: {fileID: 1326274133}
-  m_Layer: 0
+  - component: {fileID: 1326274136}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Blue (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20130,11 +22176,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.28038913, y: 0.6517929, z: 0.6501638, w: -0.27172595}
   m_LocalPosition: {x: -18.62, y: 4.23, z: 16.79}
-  m_LocalScale: {x: 110.726295, y: 110.72631, z: 110.72631}
+  m_LocalScale: {x: 110.72631, y: 110.72631, z: 110.72631}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &1326274136
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1326274132}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 3267404595893038629, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &1342849802
 GameObject:
   m_ObjectHideFlags: 0
@@ -20146,7 +22214,8 @@ GameObject:
   - component: {fileID: 1342849805}
   - component: {fileID: 1342849804}
   - component: {fileID: 1342849803}
-  m_Layer: 0
+  - component: {fileID: 1342849806}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Yellow (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20223,8 +22292,30 @@ Transform:
   m_LocalScale: {x: 119.33456, y: 119.33456, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &1342849806
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1342849802}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -494315997655246205, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &1357656677
 GameObject:
   m_ObjectHideFlags: 0
@@ -20237,7 +22328,7 @@ GameObject:
   - component: {fileID: 1357656680}
   - component: {fileID: 1357656679}
   - component: {fileID: 1357656678}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Cube (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20335,7 +22426,7 @@ Transform:
   m_LocalScale: {x: 3.2514, y: 2.052, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 4.985, z: 0}
 --- !u!1 &1401240427
 GameObject:
@@ -20348,7 +22439,8 @@ GameObject:
   - component: {fileID: 1401240430}
   - component: {fileID: 1401240429}
   - component: {fileID: 1401240428}
-  m_Layer: 0
+  - component: {fileID: 1401240431}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Blue (7)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20422,11 +22514,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.6651465, y: -0.24704693, z: -0.23847716, w: -0.66308117}
   m_LocalPosition: {x: 7.1, y: 0.79999995, z: -2.65}
-  m_LocalScale: {x: 110.726295, y: 110.72631, z: 110.72631}
+  m_LocalScale: {x: 110.726295, y: 110.72631, z: 110.72632}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90.714, y: -56.369995, z: 96.529}
+--- !u!64 &1401240431
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1401240427}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 3267404595893038629, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1001 &1487684385
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -20488,6 +22602,10 @@ PrefabInstance:
       value: Rock (18)
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -20519,7 +22637,7 @@ GameObject:
   - component: {fileID: 1491446911}
   - component: {fileID: 1491446910}
   - component: {fileID: 1491446909}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Plane
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21767,12 +23885,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1491446908}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: -1, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1512065555
 GameObject:
@@ -21785,7 +23903,8 @@ GameObject:
   - component: {fileID: 1512065558}
   - component: {fileID: 1512065557}
   - component: {fileID: 1512065556}
-  m_Layer: 0
+  - component: {fileID: 1512065559}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Yellow (9)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21859,11 +23978,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.34489244, y: 0.617292, z: 0.6172919, w: 0.34489217}
   m_LocalPosition: {x: -17.78834, y: 1.4999988, z: -14.747928}
-  m_LocalScale: {x: 119.33456, y: 119.33456, z: 119.33456}
+  m_LocalScale: {x: 119.33456, y: 119.33455, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: -238.386}
+--- !u!64 &1512065559
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1512065555}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -494315997655246205, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1001 &1518983677
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -21919,6 +24060,10 @@ PrefabInstance:
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_Name
       value: Rock (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -22354,7 +24499,8 @@ GameObject:
   - component: {fileID: 1544426218}
   - component: {fileID: 1544426217}
   - component: {fileID: 1544426216}
-  m_Layer: 0
+  - component: {fileID: 1544426219}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Yellow (15)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22431,8 +24577,30 @@ Transform:
   m_LocalScale: {x: 119.33456, y: 119.33456, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &1544426219
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1544426215}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -494315997655246205, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &1604972437
 GameObject:
   m_ObjectHideFlags: 0
@@ -22447,7 +24615,7 @@ GameObject:
   - component: {fileID: 1604972440}
   - component: {fileID: 1604972439}
   - component: {fileID: 1604972438}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Plane (7)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23695,12 +25863,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1604972437}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: -1, z: 16}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1618831765
 GameObject:
@@ -23713,7 +25881,8 @@ GameObject:
   - component: {fileID: 1618831768}
   - component: {fileID: 1618831767}
   - component: {fileID: 1618831766}
-  m_Layer: 0
+  - component: {fileID: 1618831769}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Orange (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23787,11 +25956,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.6799647, y: 0.19403115, z: 0.19402999, w: 0.67996496}
   m_LocalPosition: {x: 0.97684693, y: 1.5060477, z: 1.4846921}
-  m_LocalScale: {x: 119.33454, y: 119.33455, z: 119.33456}
+  m_LocalScale: {x: 119.33455, y: 119.33455, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: 31.853}
+--- !u!64 &1618831769
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1618831765}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -8952922970426836117, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &1625764224
 GameObject:
   m_ObjectHideFlags: 0
@@ -23803,7 +25994,8 @@ GameObject:
   - component: {fileID: 1625764227}
   - component: {fileID: 1625764226}
   - component: {fileID: 1625764225}
-  m_Layer: 0
+  - component: {fileID: 1625764228}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_02_Green (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23875,20 +26067,42 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1625764224}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.70710695, y: -0, z: 0, w: 0.7071066}
+  m_LocalRotation: {x: -0.70710695, y: -0, z: -0, w: 0.7071066}
   m_LocalPosition: {x: 18.925, y: 7.7, z: -14.31}
   m_LocalScale: {x: 119.33456, y: 119.33454, z: 119.33454}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &1625764228
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1625764224}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 8301362671835970645, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1001 &1674834774
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 362553969}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 7820a624b026675bda4dee3bca24d452, type: 3}
       propertyPath: m_LocalPosition.x
@@ -23939,6 +26153,10 @@ PrefabInstance:
       value: camp
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 7820a624b026675bda4dee3bca24d452, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 7820a624b026675bda4dee3bca24d452, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -23947,6 +26165,85 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7820a624b026675bda4dee3bca24d452, type: 3}
+--- !u!1 &1683306682
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1683306685}
+  - component: {fileID: 1683306684}
+  - component: {fileID: 1683306683}
+  m_Layer: 0
+  m_Name: EventSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1683306683
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1683306682}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01614664b831546d2ae94a42149d80ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.UI.InputSystemUIInputModule
+  m_SendPointerHoverToParent: 1
+  m_MoveRepeatDelay: 0.5
+  m_MoveRepeatRate: 0.1
+  m_XRTrackingOrigin: {fileID: 0}
+  m_ActionsAsset: {fileID: -944628639613478452, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_PointAction: {fileID: -1654692200621890270, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_MoveAction: {fileID: -8784545083839296357, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_SubmitAction: {fileID: 392368643174621059, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_CancelAction: {fileID: 7727032971491509709, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_LeftClickAction: {fileID: 3001919216989983466, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_MiddleClickAction: {fileID: -2185481485913320682, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_RightClickAction: {fileID: -4090225696740746782, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_ScrollWheelAction: {fileID: 6240969308177333660, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_TrackedDevicePositionAction: {fileID: 6564999863303420839, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_TrackedDeviceOrientationAction: {fileID: 7970375526676320489, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_DeselectOnBackgroundClick: 1
+  m_PointerBehavior: 0
+  m_CursorLockBehavior: 0
+  m_ScrollDeltaPerTick: 6
+--- !u!114 &1683306684
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1683306682}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76c392e42b5098c458856cdf6ecaaaa1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.EventSystems.EventSystem
+  m_FirstSelected: {fileID: 0}
+  m_sendNavigationEvents: 1
+  m_DragThreshold: 10
+--- !u!4 &1683306685
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1683306682}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1723196090
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -24006,6 +26303,10 @@ PrefabInstance:
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_Name
       value: Rock (23)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -24214,7 +26515,8 @@ GameObject:
   - component: {fileID: 1738163331}
   - component: {fileID: 1738163330}
   - component: {fileID: 1738163329}
-  m_Layer: 0
+  - component: {fileID: 1738163332}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_01_Blue_ (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24288,11 +26590,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.26206395, y: 0.6656818, z: 0.6462802, w: -0.26554123}
   m_LocalPosition: {x: -18.2, y: 4.47, z: 14.62}
-  m_LocalScale: {x: 110.72632, y: 110.72629, z: 110.72631}
+  m_LocalScale: {x: 110.72632, y: 110.72627, z: 110.7263}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &1738163332
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1738163328}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -4508020547389175349, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &1762105530
 GameObject:
   m_ObjectHideFlags: 0
@@ -24307,7 +26631,7 @@ GameObject:
   - component: {fileID: 1762105533}
   - component: {fileID: 1762105532}
   - component: {fileID: 1762105531}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Plane (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25555,12 +27879,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1762105530}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 16, y: -1, z: 16}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1765515443
 PrefabInstance:
@@ -25615,6 +27939,10 @@ PrefabInstance:
       value: Rock (1)
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -25646,7 +27974,7 @@ GameObject:
   - component: {fileID: 1776985815}
   - component: {fileID: 1776985814}
   - component: {fileID: 1776985813}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: PolyShape (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26553,7 +28881,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 266.678, z: 0}
 --- !u!1 &1820319541
 GameObject:
@@ -26566,7 +28894,8 @@ GameObject:
   - component: {fileID: 1820319544}
   - component: {fileID: 1820319543}
   - component: {fileID: 1820319542}
-  m_Layer: 0
+  - component: {fileID: 1820319545}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_01_Orange (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26643,8 +28972,30 @@ Transform:
   m_LocalScale: {x: 119.33455, y: 119.33458, z: 119.33459}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: 113.687}
+--- !u!64 &1820319545
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1820319541}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -6775281492925047525, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &1829848959
 GameObject:
   m_ObjectHideFlags: 0
@@ -26656,7 +29007,8 @@ GameObject:
   - component: {fileID: 1829848962}
   - component: {fileID: 1829848961}
   - component: {fileID: 1829848960}
-  m_Layer: 0
+  - component: {fileID: 1829848963}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Yellow (12)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26733,8 +29085,30 @@ Transform:
   m_LocalScale: {x: 119.33456, y: 119.33456, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &1829848963
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1829848959}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -494315997655246205, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &1862360004
 GameObject:
   m_ObjectHideFlags: 0
@@ -26746,7 +29120,8 @@ GameObject:
   - component: {fileID: 1862360007}
   - component: {fileID: 1862360006}
   - component: {fileID: 1862360005}
-  m_Layer: 0
+  - component: {fileID: 1862360008}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Yellow (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26823,8 +29198,30 @@ Transform:
   m_LocalScale: {x: 119.33456, y: 119.33456, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &1862360008
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1862360004}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -494315997655246205, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &1864389204
 GameObject:
   m_ObjectHideFlags: 0
@@ -26836,7 +29233,8 @@ GameObject:
   - component: {fileID: 1864389207}
   - component: {fileID: 1864389206}
   - component: {fileID: 1864389205}
-  m_Layer: 0
+  - component: {fileID: 1864389208}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_02_Yellow (11)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26910,11 +29308,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.5432989, y: -0.45257774, z: -0.4525777, w: 0.5432985}
   m_LocalPosition: {x: -16.428, y: 1.8900001, z: -7.887}
-  m_LocalScale: {x: 119.33455, y: 119.33455, z: 119.33456}
+  m_LocalScale: {x: 119.33454, y: 119.33455, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: -79.59}
+--- !u!64 &1864389208
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1864389204}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1980196398115357578, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &1872015428
 GameObject:
   m_ObjectHideFlags: 0
@@ -26926,7 +29346,8 @@ GameObject:
   - component: {fileID: 1872015431}
   - component: {fileID: 1872015430}
   - component: {fileID: 1872015429}
-  m_Layer: 0
+  - component: {fileID: 1872015432}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_02_Yellow (7)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26998,13 +29419,35 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1872015428}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.3932928, y: -0.58764017, z: -0.58764, w: -0.39329273}
+  m_LocalRotation: {x: 0.39329275, y: -0.5876401, z: -0.5876399, w: -0.39329267}
   m_LocalPosition: {x: -16.107006, y: 1.8900015, z: -16.780918}
-  m_LocalScale: {x: 119.33455, y: 119.33455, z: 119.33456}
+  m_LocalScale: {x: 119.334595, y: 119.33458, z: 119.33459}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: -247.587}
+--- !u!64 &1872015432
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1872015428}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1980196398115357578, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!43 &1879700904
 Mesh:
   m_ObjectHideFlags: 0
@@ -27224,7 +29667,8 @@ GameObject:
   - component: {fileID: 1884448896}
   - component: {fileID: 1884448895}
   - component: {fileID: 1884448894}
-  m_Layer: 0
+  - component: {fileID: 1884448897}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Yellow (10)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27298,11 +29742,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.34489244, y: 0.617292, z: 0.6172919, w: 0.34489217}
   m_LocalPosition: {x: -14.229707, y: 1.5, z: -14.45021}
-  m_LocalScale: {x: 119.33456, y: 119.33456, z: 119.33456}
+  m_LocalScale: {x: 119.33456, y: 119.33455, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: -238.386}
+--- !u!64 &1884448897
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884448893}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -494315997655246205, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1001 &1901619443
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -27360,6 +29826,10 @@ PrefabInstance:
       value: Rock (4)
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -27388,7 +29858,8 @@ GameObject:
   - component: {fileID: 1903671139}
   - component: {fileID: 1903671138}
   - component: {fileID: 1903671137}
-  m_Layer: 0
+  - component: {fileID: 1903671140}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_02_Yellow (12)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27462,11 +29933,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.5432989, y: -0.45257774, z: -0.4525777, w: 0.5432985}
   m_LocalPosition: {x: 1.1299992, y: 1.8900001, z: -4.95}
-  m_LocalScale: {x: 119.33455, y: 119.33455, z: 119.33456}
+  m_LocalScale: {x: 119.33454, y: 119.33455, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: -79.59}
+--- !u!64 &1903671140
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1903671136}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1980196398115357578, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &1928480901
 GameObject:
   m_ObjectHideFlags: 0
@@ -27478,7 +29971,8 @@ GameObject:
   - component: {fileID: 1928480904}
   - component: {fileID: 1928480903}
   - component: {fileID: 1928480902}
-  m_Layer: 0
+  - component: {fileID: 1928480905}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_01_Blue_ (8)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27552,11 +30046,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.5319287, y: 0.4704973, z: 0.44468638, w: 0.5458371}
   m_LocalPosition: {x: -9.67381, y: 4.4822083, z: 17.320759}
-  m_LocalScale: {x: 110.72632, y: 110.72629, z: 110.72631}
+  m_LocalScale: {x: 110.72632, y: 110.72628, z: 110.72631}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -87.624, y: -257.982, z: -21.345}
+--- !u!64 &1928480905
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1928480901}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -4508020547389175349, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1001 &1958680356
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -27612,6 +30128,10 @@ PrefabInstance:
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_Name
       value: Rock (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -27688,6 +30208,10 @@ PrefabInstance:
       value: Rock (16)
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -27716,7 +30240,8 @@ GameObject:
   - component: {fileID: 1985245074}
   - component: {fileID: 1985245073}
   - component: {fileID: 1985245072}
-  m_Layer: 0
+  - component: {fileID: 1985245075}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_02_Orange (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27790,11 +30315,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.50843084, y: 0.49142423, z: 0.49142388, w: 0.5084318}
   m_LocalPosition: {x: 12.43, y: 3.8439999, z: 19.061}
-  m_LocalScale: {x: 119.33455, y: 119.33458, z: 119.33459}
+  m_LocalScale: {x: 119.33456, y: 119.33459, z: 119.33459}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: 88.051}
+--- !u!64 &1985245075
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1985245071}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 5270587515544080718, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &1995751654
 GameObject:
   m_ObjectHideFlags: 0
@@ -27809,7 +30356,7 @@ GameObject:
   - component: {fileID: 1995751657}
   - component: {fileID: 1995751656}
   - component: {fileID: 1995751655}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Cube
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28110,10 +30657,10 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.0065505514, z: -0, w: 0.99997854}
   m_LocalPosition: {x: -14.939, y: -0.4899, z: 1.723}
-  m_LocalScale: {x: 1, y: 1.0203247, z: 3.8538482}
+  m_LocalScale: {x: 1, y: 1.0203247, z: 3.8538487}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0.751, z: 0}
 --- !u!1 &1997119040
 GameObject:
@@ -28129,7 +30676,7 @@ GameObject:
   - component: {fileID: 1997119043}
   - component: {fileID: 1997119042}
   - component: {fileID: 1997119041}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Plane (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29377,12 +31924,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1997119040}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -16, y: -1, z: 16}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!43 &2010038919
 Mesh:
@@ -29576,7 +32123,7 @@ GameObject:
   - component: {fileID: 2025661734}
   - component: {fileID: 2025661733}
   - component: {fileID: 2025661732}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Plane (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -30824,12 +33371,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2025661731}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: -1, z: -16}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2037937070
 GameObject:
@@ -30842,7 +33389,8 @@ GameObject:
   - component: {fileID: 2037937073}
   - component: {fileID: 2037937072}
   - component: {fileID: 2037937071}
-  m_Layer: 0
+  - component: {fileID: 2037937074}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Blue (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -30916,11 +33464,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.28038913, y: 0.6517929, z: 0.6501638, w: -0.27172595}
   m_LocalPosition: {x: -18, y: 4.24, z: 19.61}
-  m_LocalScale: {x: 110.726295, y: 110.72631, z: 110.72631}
+  m_LocalScale: {x: 110.72631, y: 110.72631, z: 110.72631}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &2037937074
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2037937070}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 3267404595893038629, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1001 &2064410035
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -30980,6 +33550,10 @@ PrefabInstance:
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_Name
       value: Rock (21)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -31060,6 +33634,10 @@ PrefabInstance:
       value: Rock (14)
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -31088,7 +33666,8 @@ GameObject:
   - component: {fileID: 2076741709}
   - component: {fileID: 2076741708}
   - component: {fileID: 2076741707}
-  m_Layer: 0
+  - component: {fileID: 2076741710}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_02_Yellow (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31162,11 +33741,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.5432989, y: -0.45257774, z: -0.4525777, w: 0.5432985}
   m_LocalPosition: {x: -14.03, y: 1.8900001, z: -11.84}
-  m_LocalScale: {x: 119.33455, y: 119.33455, z: 119.33456}
+  m_LocalScale: {x: 119.33454, y: 119.33455, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: -79.59}
+--- !u!64 &2076741710
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2076741706}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1980196398115357578, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &2083513438
 GameObject:
   m_ObjectHideFlags: 0
@@ -31178,7 +33779,8 @@ GameObject:
   - component: {fileID: 2083513441}
   - component: {fileID: 2083513440}
   - component: {fileID: 2083513439}
-  m_Layer: 0
+  - component: {fileID: 2083513442}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_01_Blue_ (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31255,8 +33857,30 @@ Transform:
   m_LocalScale: {x: 110.72632, y: 110.72629, z: 110.72631}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -87.943, y: 70, z: -32.006}
+--- !u!64 &2083513442
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2083513438}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -4508020547389175349, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!43 &2084169341
 Mesh:
   m_ObjectHideFlags: 0
@@ -31464,7 +34088,7 @@ GameObject:
   - component: {fileID: 2091288668}
   - component: {fileID: 2091288667}
   - component: {fileID: 2091288666}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Water
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31872,12 +34496,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2091288665}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 22.31, y: -1, z: -12.25}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2100692766
 GameObject:
@@ -31890,7 +34514,8 @@ GameObject:
   - component: {fileID: 2100692769}
   - component: {fileID: 2100692768}
   - component: {fileID: 2100692767}
-  m_Layer: 0
+  - component: {fileID: 2100692770}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Blue (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31964,11 +34589,38 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.6747784, y: 0.21937682, z: 0.22481163, w: -0.66783816}
   m_LocalPosition: {x: 4.6083555, y: 0.8719492, z: 3.3399053}
-  m_LocalScale: {x: 110.726295, y: 110.72631, z: 110.72631}
+  m_LocalScale: {x: 110.72628, y: 110.72631, z: 110.72632}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: -90.714, y: -56.369995, z: 19.757996}
+--- !u!64 &2100692770
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2100692766}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 3267404595893038629, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
+--- !u!4 &2121925347 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2476094461513794983, guid: 9e115809f9331727cb7e9cbe42dd3661, type: 3}
+  m_PrefabInstance: {fileID: 838903360}
+  m_PrefabAsset: {fileID: 0}
 --- !u!43 &2146173032
 Mesh:
   m_ObjectHideFlags: 0
@@ -32206,10 +34858,10 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.52008736, y: -0.47907126, z: -0.47907203, w: 0.52008647}
   m_LocalPosition: {x: 18.872, y: 7.34, z: -11.685}
-  m_LocalScale: {x: 119.33458, y: 119.33458, z: 119.33459}
+  m_LocalScale: {x: 119.33457, y: 119.33457, z: 119.33459}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!23 &1218555397553038753
 MeshRenderer:
@@ -32271,7 +34923,8 @@ GameObject:
   - component: {fileID: 787286321333791419}
   - component: {fileID: 6018115356585941360}
   - component: {fileID: 5985880878575195}
-  m_Layer: 0
+  - component: {fileID: 6018115356585941361}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Green
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32402,10 +35055,10 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.5267539, y: -0.4717313, z: -0.47173208, w: 0.526753}
   m_LocalPosition: {x: 18.61, y: 1.5068882, z: -5.79}
-  m_LocalScale: {x: 119.33454, y: 119.33455, z: 119.33456}
+  m_LocalScale: {x: 119.33455, y: 119.33455, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2224132922128116074
 GameObject:
@@ -32418,7 +35071,8 @@ GameObject:
   - component: {fileID: 3805147331173956026}
   - component: {fileID: 4251069462519207999}
   - component: {fileID: 8125799046752305014}
-  m_Layer: 0
+  - component: {fileID: 8125799046752305015}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_01_Blue_
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32436,7 +35090,8 @@ GameObject:
   - component: {fileID: 5343186458451131911}
   - component: {fileID: 6783367473263493220}
   - component: {fileID: 1952617115368951963}
-  m_Layer: 0
+  - component: {fileID: 6783367473263493221}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_02_Yellow
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32552,7 +35207,8 @@ GameObject:
   - component: {fileID: 3888102225192601015}
   - component: {fileID: 6903574897594135956}
   - component: {fileID: 2734007429214180415}
-  m_Layer: 0
+  - component: {fileID: 6903574897594135957}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Yellow
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32675,10 +35331,10 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.26206395, y: 0.6656818, z: 0.6462802, w: -0.26554123}
   m_LocalPosition: {x: -19.44, y: 4.62, z: 21.46}
-  m_LocalScale: {x: 110.72632, y: 110.72629, z: 110.72631}
+  m_LocalScale: {x: 110.72632, y: 110.72627, z: 110.7263}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &3888102225192601015
 Transform:
@@ -32693,7 +35349,7 @@ Transform:
   m_LocalScale: {x: 119.33456, y: 119.33456, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &4251069462519207999
 MeshFilter:
@@ -32711,12 +35367,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8345798324434371808}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.70710695, y: -0, z: 0, w: 0.7071066}
+  m_LocalRotation: {x: -0.70710695, y: -0, z: -0, w: 0.7071066}
   m_LocalPosition: {x: 15.526, y: 7.705, z: -11.54}
   m_LocalScale: {x: 119.33456, y: 119.33454, z: 119.33454}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &4996706965523566819
 GameObject:
@@ -32729,7 +35385,8 @@ GameObject:
   - component: {fileID: 7368723531793128581}
   - component: {fileID: 3671246242271258038}
   - component: {fileID: 3381222988214259169}
-  m_Layer: 0
+  - component: {fileID: 7368723531793128582}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Blue
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32746,10 +35403,10 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.6864953, y: -0.16948274, z: -0.1694828, w: 0.686495}
   m_LocalPosition: {x: -3.39, y: 1.8900001, z: -19.35}
-  m_LocalScale: {x: 119.33455, y: 119.33455, z: 119.33456}
+  m_LocalScale: {x: 119.33453, y: 119.33453, z: 119.33456}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!23 &5530424409916275613
 MeshRenderer:
@@ -32810,10 +35467,10 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.31825, y: 0.63943, z: 0.62171173, w: -0.32143548}
   m_LocalPosition: {x: -19.71, y: 4.37, z: 12.6}
-  m_LocalScale: {x: 110.72632, y: 110.72629, z: 110.72632}
+  m_LocalScale: {x: 110.72633, y: 110.72629, z: 110.72632}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &5562520040980229487
 MeshFilter:
@@ -32831,6 +35488,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1360402277824479306}
   m_Mesh: {fileID: -5530839017816180272, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
+--- !u!64 &6018115356585941361
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1360402277824479306}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -5530839017816180272, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &6069846198439541129
 GameObject:
   m_ObjectHideFlags: 0
@@ -32842,7 +35521,8 @@ GameObject:
   - component: {fileID: 2094281880672991104}
   - component: {fileID: 6112301603382934400}
   - component: {fileID: 3370036621650623931}
-  m_Layer: 0
+  - component: {fileID: 6112301603382934401}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_03_Orange
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32857,6 +35537,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6069846198439541129}
   m_Mesh: {fileID: -8952922970426836117, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
+--- !u!64 &6112301603382934401
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6069846198439541129}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -8952922970426836117, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &6703208618646272829
 GameObject:
   m_ObjectHideFlags: 0
@@ -32868,7 +35570,8 @@ GameObject:
   - component: {fileID: 8673977764109517690}
   - component: {fileID: 8800759595568781377}
   - component: {fileID: 5530424409916275613}
-  m_Layer: 0
+  - component: {fileID: 8800759595568781378}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_01_Orange
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32886,13 +35589,36 @@ GameObject:
   - component: {fileID: 5542102195865182298}
   - component: {fileID: 1880447613642308925}
   - component: {fileID: 2054258047347379120}
-  m_Layer: 0
+  - component: {fileID: 6761025322623126085}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_02_Blue
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
   m_IsActive: 1
+--- !u!64 &6761025322623126085
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6761025322623126084}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 8450866522585854118, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!33 &6783367473263493220
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -32901,6 +35627,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2268606162033346419}
   m_Mesh: {fileID: 1980196398115357578, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
+--- !u!64 &6783367473263493221
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2268606162033346419}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1980196398115357578, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!33 &6903574897594135956
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -32908,6 +35656,28 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3365349941327568765}
+  m_Mesh: {fileID: -494315997655246205, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
+--- !u!64 &6903574897594135957
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3365349941327568765}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
   m_Mesh: {fileID: -494315997655246205, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &6990228015756713161
 GameObject:
@@ -32920,7 +35690,8 @@ GameObject:
   - component: {fileID: 8718774299530630408}
   - component: {fileID: 8612161779300682340}
   - component: {fileID: 1218555397553038753}
-  m_Layer: 0
+  - component: {fileID: 8718774299530630409}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_02_Orange
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32937,11 +35708,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.28038913, y: 0.6517929, z: 0.6501638, w: -0.27172595}
   m_LocalPosition: {x: -16.353443, y: 4.237149, z: 21.446766}
-  m_LocalScale: {x: 110.726295, y: 110.72631, z: 110.72631}
+  m_LocalScale: {x: 110.72631, y: 110.72631, z: 110.72631}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &7368723531793128582
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4996706965523566819}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 3267404595893038629, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1 &7466259919171385779
 GameObject:
   m_ObjectHideFlags: 0
@@ -32953,7 +35746,8 @@ GameObject:
   - component: {fileID: 8956680308979411873}
   - component: {fileID: 5562520040980229487}
   - component: {fileID: 3002862669553618123}
-  m_Layer: 0
+  - component: {fileID: 8956680308979411874}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_01_Green
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33058,6 +35852,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &8125799046752305015
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2224132922128116074}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -4508020547389175349, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!4 &8238294867140869334 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4394719980680197349, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
@@ -33074,13 +35890,36 @@ GameObject:
   - component: {fileID: 4518846594984670608}
   - component: {fileID: 1994945128285300368}
   - component: {fileID: 7940754744579853904}
-  m_Layer: 0
+  - component: {fileID: 8345798324434371809}
+  m_Layer: 3
   m_Name: Lowpoly_Pine_02_Green
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
   m_IsActive: 1
+--- !u!64 &8345798324434371809
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8345798324434371808}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 8301362671835970645, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!33 &8612161779300682340
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -33099,10 +35938,10 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.70701414, y: -0.011457442, z: -0.011457447, w: 0.70701385}
   m_LocalPosition: {x: 16.891132, y: 1.946218, z: -7.8623013}
-  m_LocalScale: {x: 119.33455, y: 119.33458, z: 119.33459}
+  m_LocalScale: {x: 119.33454, y: 119.33457, z: 119.33459}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &8718774299530630408
 Transform:
@@ -33114,11 +35953,33 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.70701414, y: -0.011457442, z: -0.011457447, w: 0.70701385}
   m_LocalPosition: {x: 20.130606, y: 1.910841, z: -7.963616}
-  m_LocalScale: {x: 119.33455, y: 119.33458, z: 119.33459}
+  m_LocalScale: {x: 119.33454, y: 119.33457, z: 119.33459}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &8718774299530630409
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6990228015756713161}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 5270587515544080718, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!33 &8800759595568781377
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -33126,6 +35987,28 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6703208618646272829}
+  m_Mesh: {fileID: -6775281492925047525, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
+--- !u!64 &8800759595568781378
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6703208618646272829}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
   m_Mesh: {fileID: -6775281492925047525, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!4 &8956680308979411873
 Transform:
@@ -33135,13 +36018,35 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7466259919171385779}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.70710695, y: -0, z: 0, w: 0.7071066}
+  m_LocalRotation: {x: -0.70710695, y: -0, z: -0, w: 0.7071066}
   m_LocalPosition: {x: 12.626, y: 7.758951, z: -12.844}
   m_LocalScale: {x: 119.33456, y: 119.33454, z: 119.33454}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 362553969}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &8956680308979411874
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7466259919171385779}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 7070221899173518630, guid: dc154f0d4768a15228ae8f20904a1621, type: 3}
 --- !u!1001 &9117181048945541817
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -33199,6 +36104,10 @@ PrefabInstance:
       value: Rock
       objectReference: {fileID: 0}
     - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6076984681930034124, guid: edb07b71d0a9e3ac29be54323fd3153e, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -33215,111 +36124,9 @@ PrefabInstance:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 1491446914}
-  - {fileID: 1284423374}
-  - {fileID: 1762105536}
-  - {fileID: 1997119046}
-  - {fileID: 798080597}
-  - {fileID: 1604972443}
-  - {fileID: 2025661737}
-  - {fileID: 803562826}
-  - {fileID: 902928999}
-  - {fileID: 991075922}
-  - {fileID: 881020382}
-  - {fileID: 1776985818}
-  - {fileID: 120916467}
   - {fileID: 1297541914}
   - {fileID: 1530845915}
-  - {fileID: 881254199}
-  - {fileID: 1995751660}
-  - {fileID: 1061825755}
-  - {fileID: 98932527}
-  - {fileID: 873815529}
-  - {fileID: 303696238}
-  - {fileID: 2091288671}
-  - {fileID: 991527275}
-  - {fileID: 501616630}
-  - {fileID: 1357656681}
-  - {fileID: 3805147331173956026}
-  - {fileID: 85314269}
-  - {fileID: 132786073}
-  - {fileID: 522434169}
-  - {fileID: 1928480904}
-  - {fileID: 491766718}
-  - {fileID: 1124825930}
-  - {fileID: 396317812}
-  - {fileID: 1254400736}
-  - {fileID: 571445946}
-  - {fileID: 430550315}
-  - {fileID: 546277228}
-  - {fileID: 1738163331}
-  - {fileID: 8956680308979411873}
-  - {fileID: 659241992}
-  - {fileID: 8673977764109517690}
-  - {fileID: 5542102195865182298}
-  - {fileID: 4518846594984670608}
-  - {fileID: 697209104}
-  - {fileID: 991586095}
-  - {fileID: 819034510}
-  - {fileID: 1625764227}
-  - {fileID: 8718774299530630408}
-  - {fileID: 132578877}
-  - {fileID: 1820319544}
-  - {fileID: 339996776}
-  - {fileID: 1103026125}
-  - {fileID: 1250180817}
-  - {fileID: 332226868}
-  - {fileID: 1985245074}
-  - {fileID: 1618831768}
-  - {fileID: 759072222}
-  - {fileID: 77347851}
-  - {fileID: 127018419}
-  - {fileID: 5343186458451131911}
-  - {fileID: 7368723531793128581}
-  - {fileID: 2037937073}
-  - {fileID: 2100692769}
-  - {fileID: 1209803509}
-  - {fileID: 2083513441}
-  - {fileID: 1401240430}
-  - {fileID: 520442719}
-  - {fileID: 867235562}
-  - {fileID: 1326274135}
-  - {fileID: 847160714}
-  - {fileID: 787286321333791419}
-  - {fileID: 752887953}
-  - {fileID: 1095156438}
-  - {fileID: 612131558}
-  - {fileID: 1127350088}
-  - {fileID: 1132845519}
-  - {fileID: 2094281880672991104}
-  - {fileID: 3888102225192601015}
-  - {fileID: 1862360007}
-  - {fileID: 1829848962}
-  - {fileID: 480482038}
-  - {fileID: 450285538}
-  - {fileID: 1342849805}
-  - {fileID: 783019296}
-  - {fileID: 1297704270}
-  - {fileID: 1872015431}
-  - {fileID: 687523001}
-  - {fileID: 1884448896}
-  - {fileID: 223733581}
-  - {fileID: 11067432}
-  - {fileID: 1512065558}
-  - {fileID: 815381612}
-  - {fileID: 1225297696}
-  - {fileID: 227207956}
-  - {fileID: 633987933}
-  - {fileID: 440171162}
-  - {fileID: 316330913}
-  - {fileID: 370659224}
-  - {fileID: 2076741709}
-  - {fileID: 461536666}
-  - {fileID: 541190280}
-  - {fileID: 1903671139}
-  - {fileID: 1544426218}
-  - {fileID: 771045265}
-  - {fileID: 1864389207}
-  - {fileID: 684268668}
-  - {fileID: 821085740}
-  - {fileID: 1674834774}
+  - {fileID: 838903360}
+  - {fileID: 362553969}
+  - {fileID: 703476699}
+  - {fileID: 1683306685}
