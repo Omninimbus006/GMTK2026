@@ -1,5 +1,7 @@
 using System;
+using TMPro;
 using UnityEngine;
+using UnityEngine.Assertions;
 
 public class WeaponControl : MonoBehaviour
 {
@@ -7,112 +9,136 @@ public class WeaponControl : MonoBehaviour
     public ThingInHand thingInHandLeft { get; private set; } 
     public bool isCurrentlyTwoHanded { get; private set; }
     
+    [SerializeField] private TextMeshProUGUI ammoCounterLeft, ammoCounterRight;
+    [SerializeField] private Transform leftMountPoint;
+    
     private UpgradesManager upgradesManager;
     private StatusManager statusManager;
-    
-    public event Action OnPrimaryFirePressed;
-    public event Action OnPrimaryFireReleased;
-    public event Action OnSecondaryFirePressed;
-    public event Action OnSecondaryFireReleased;
-    public event Action OnReload;
     
     private void Start()
     {
         upgradesManager = GetComponentInParent<UpgradesManager>();
         statusManager = GetComponentInParent<StatusManager>();
+        RegisterWeapon(typeof(Pistol), true);
+        RegisterWeapon(typeof(Pistol), false);
     }
 
     public void RegisterWeapon(Type thingType, bool isLeft)
     {
-        ThingInHand thingy = (ThingInHand)Activator.CreateInstance(thingType);
-        DeregisterWeapon(isLeft, thingy.isTwoHanded);
+        PlayerInput input = GetComponentInParent<PlayerInput>();
+        Assert.IsNotNull(input);
+        ThingInHand thingy = (ThingInHand)gameObject.AddComponent(thingType);
+        if (thingInHandLeft != null || thingInHandRight != null)
+        {
+            DeregisterWeapon(isLeft, thingy.isTwoHanded);
+        }
 
         if (thingy.isTwoHanded)
         {
             isCurrentlyTwoHanded = true;
             thingInHandRight = thingy;
-            OnPrimaryFirePressed += thingInHandRight.OnFirePressed;
-            OnPrimaryFireReleased += thingInHandRight.OnFireReleased;
-            OnSecondaryFirePressed += thingInHandRight.OnSecondFirePressed;
-            OnSecondaryFireReleased += thingInHandRight.OnSecondFireReleased;
+            input.PrimaryFire += thingInHandRight.OnFirePressed;
+            input.PrimaryFireRelease += thingInHandRight.OnFireReleased;
+            input.SecondaryFire += thingInHandRight.OnSecondFirePressed;
+            input.SecondaryFireRelease += thingInHandRight.OnSecondFireReleased;
+            thingInHandRight.ammoCounter = ammoCounterRight;
         }
         else if (isLeft)
         {
             isCurrentlyTwoHanded = false;
             thingInHandLeft = thingy;
-            OnSecondaryFirePressed += thingInHandLeft.OnFirePressed;
-            OnSecondaryFireReleased += thingInHandLeft.OnFireReleased;
+            input.SecondaryFire += thingInHandLeft.OnFirePressed;
+            input.SecondaryFireRelease += thingInHandLeft.OnFireReleased;
+            thingInHandLeft.ammoCounter = ammoCounterLeft;
         }
         else
         {
             isCurrentlyTwoHanded = false;
             thingInHandRight = thingy;
-            OnPrimaryFirePressed += thingInHandRight.OnFirePressed;
-            OnPrimaryFireReleased += thingInHandRight.OnFireReleased;
+            input.PrimaryFire += thingInHandRight.OnFirePressed;
+            input.PrimaryFireRelease += thingInHandRight.OnFireReleased;
+            thingInHandRight.ammoCounter = ammoCounterRight;
         }
+        SpawnObject(isLeft,thingy.Model);
         if (thingy is Weapon weapon)
         {
-            OnReload += weapon.OnReload;
+            input.Reload += weapon.OnReload;
         }
+    }
+
+    void SpawnObject(bool isLeft, GameObject obj)
+    {
+        Vector3 spawnPosition;
+        if (isLeft) { spawnPosition = leftMountPoint.position; }
+        else { spawnPosition = transform.position; }
+        Quaternion spawnRotation = Quaternion.identity;
+        Instantiate(obj, spawnPosition, spawnRotation,transform);
     }
 
     public void DeregisterWeapon(bool isLeft, bool isTwoHanded)
     {
+        PlayerInput input = GetComponentInParent<PlayerInput>();
+        Assert.IsNotNull(input);
         if (!isTwoHanded && !isCurrentlyTwoHanded)
         {
             if (isLeft && thingInHandLeft  != null)
             {
-                OnSecondaryFirePressed -= thingInHandLeft.OnFirePressed;
-                OnSecondaryFireReleased -= thingInHandLeft.OnFireReleased;
+                input.SecondaryFire -= thingInHandLeft.OnFirePressed;
+                input.SecondaryFireRelease -= thingInHandLeft.OnFireReleased;
                 if (thingInHandLeft is Weapon weapon)
                 {
-                    OnReload -= weapon.OnReload;
+                    input.Reload -= weapon.OnReload;
                 }
+                Destroy(thingInHandLeft); 
                 thingInHandLeft = null;
             }
 
-            if (!isLeft)
+            if (!isLeft && thingInHandRight != null)
             {
-                OnPrimaryFirePressed -= thingInHandRight.OnFirePressed;
-                OnPrimaryFireReleased -= thingInHandRight.OnFireReleased;
+                input.PrimaryFire -= thingInHandRight.OnFirePressed;
+                input.PrimaryFireRelease -= thingInHandRight.OnFireReleased;
                 if (thingInHandRight is Weapon weapon)
                 {
-                    OnReload -= weapon.OnReload;
+                    input.Reload -= weapon.OnReload;
                 }
+                Destroy(thingInHandRight); 
                 thingInHandRight = null;
             }
         }
         if(isCurrentlyTwoHanded && thingInHandRight != null )
         {
-            OnPrimaryFirePressed -= thingInHandRight.OnFirePressed;
-            OnPrimaryFireReleased -= thingInHandRight.OnFireReleased;
-            OnSecondaryFirePressed -= thingInHandRight.OnSecondFirePressed;
-            OnSecondaryFireReleased -= thingInHandRight.OnSecondFireReleased;
+            input.PrimaryFire -= thingInHandRight.OnFirePressed;
+            input.PrimaryFireRelease -= thingInHandRight.OnFireReleased;
+            input.SecondaryFire -= thingInHandRight.OnSecondFirePressed;
+            input.SecondaryFireRelease -= thingInHandRight.OnSecondFireReleased;
             if (thingInHandRight is Weapon weapon)
             {
-                OnReload -= weapon.OnReload;
+                input.Reload -= weapon.OnReload;
             }
+            Destroy(thingInHandRight); 
             thingInHandRight = null;
         }
 
         if (isTwoHanded && !isCurrentlyTwoHanded && thingInHandLeft != null)
         {
-            OnSecondaryFirePressed -= thingInHandLeft.OnFirePressed;
-            OnSecondaryFireReleased -= thingInHandLeft.OnFireReleased;
+            input.SecondaryFire -= thingInHandLeft.OnFirePressed;
+            input.SecondaryFireRelease -= thingInHandLeft.OnFireReleased;
             if (thingInHandLeft is Weapon weapon)
             {
-                OnReload -= weapon.OnReload;
+                input.Reload -= weapon.OnReload;
             }
+            Destroy(thingInHandLeft); 
             thingInHandLeft = null;
         }
         if (isTwoHanded && !isCurrentlyTwoHanded && thingInHandRight != null)
         {
-            OnSecondaryFirePressed -= thingInHandRight.OnFirePressed;
-            OnSecondaryFireReleased -= thingInHandRight.OnFireReleased;
+            input.SecondaryFire -= thingInHandRight.OnFirePressed;
+            input.SecondaryFireRelease -= thingInHandRight.OnFireReleased;
             if (thingInHandLeft is Weapon weapon)
             {
-                OnReload -= weapon.OnReload;
+                input.Reload -= weapon.OnReload;
             }
+            Destroy(thingInHandLeft); 
             thingInHandRight = null;
         }
     }

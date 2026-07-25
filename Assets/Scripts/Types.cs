@@ -1,10 +1,12 @@
 // Empty for now, this file is mostly for storing all our enums, structs, and static/instanceable classes in one place
 
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.ComponentModel;
 using UnityEngine;
 using UnityEngine.Rendering;
+using TMPro;
 
 public class Types
 {
@@ -112,9 +114,10 @@ public interface Upgrade : Collectible
     public bool IsSingleton { get; }
 }
 
-public abstract class ThingInHand : Collectible
+public abstract class ThingInHand : MonoBehaviour, Collectible
 {
     public abstract Rarity Rarity { get; }
+    public virtual TextMeshProUGUI ammoCounter { get; set; }
     public abstract bool isTwoHanded { get; }
     public abstract GameObject Model { get; }
     public virtual float ammoAndDurability { get; set; }
@@ -131,19 +134,24 @@ public abstract class Weapon : ThingInHand
     public virtual float currentMag { get; set; }
     public abstract float Accuracy { get; }
     public abstract int numberOfShots { get; }
-    
+    public abstract float timeBetwenShots { get; }
+    private bool isShooting { get; set; }
     public virtual void OnReload()
     {
         ammoAndDurability -= magSize - currentMag;
         currentMag = magSize;
+        ammoCounter.text = $"{currentMag}/{ammoAndDurability}";
     }
     public override void OnFirePressed()
     {
-        
+        Debug.Log("OnFirePressed");
+        isShooting = true;
+        StartCoroutine(Shoot());
     }
     public override void OnFireReleased()
     {
-        
+        Debug.Log("OnFireReleased");
+        isShooting = false;
     }
     public override void OnSecondFirePressed()
     {
@@ -152,6 +160,22 @@ public abstract class Weapon : ThingInHand
     public override void OnSecondFireReleased()
     {
         
+    }
+    private IEnumerator Shoot()
+    {
+        while (isShooting)
+        {
+            if (currentMag > 0)
+            {
+                currentMag--;
+            }
+            else
+            {
+                Debug.Log("OutOfAmmo");
+            }
+            ammoCounter.text = $"{currentMag}/{ammoAndDurability}";
+            yield return new WaitForSeconds(timeBetwenShots);
+        }
     }
 }
 

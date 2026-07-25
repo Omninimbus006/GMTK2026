@@ -13,18 +13,19 @@ public class PlayerInput : MonoBehaviour
 
     public event Action Sprint;
     public event Action SprintRelease;
-    
+
     public event Action Interact;
-    
+
     public event Action PrimaryFire;
     public event Action PrimaryFireRelease;
     public event Action SecondaryFire;
     public event Action SecondaryFireRelease;
+    public event Action Reload;
 
     public event Action OffensiveAbilityActivate;
     public event Action DefensiveAbilityActivate;
     public event Action UtilityAbilityActivate;
-    
+
     private InputAction move;
     private InputAction look;
 
@@ -46,8 +47,9 @@ public class PlayerInput : MonoBehaviour
         InputSystem.actions.FindAction("Offensive Ability").started += OnOffensiveAbilityPressed;
         InputSystem.actions.FindAction("Defensive Ability").started += OnDefensiveAbilityPressed;
         InputSystem.actions.FindAction("Utility Ability").started += OnUtilityAbilityPressed;
+        InputSystem.actions.FindAction("Reload").started += OnReloadPressed;
     }
-    
+
     // Update is called once per frame
     private void Update()
     {
@@ -84,7 +86,7 @@ public class PlayerInput : MonoBehaviour
     {
         PrimaryFireRelease?.Invoke();
     }
-    
+
     private void OnSecondaryFirePressed(InputAction.CallbackContext context)
     {
         SecondaryFire?.Invoke();
@@ -104,7 +106,7 @@ public class PlayerInput : MonoBehaviour
     {
         SprintRelease?.Invoke();
     }
-    
+
     private void OnOffensiveAbilityPressed(InputAction.CallbackContext context)
     {
         OffensiveAbilityActivate?.Invoke();
@@ -114,9 +116,15 @@ public class PlayerInput : MonoBehaviour
     {
         DefensiveAbilityActivate?.Invoke();
     }
-    
+
     private void OnUtilityAbilityPressed(InputAction.CallbackContext context)
     {
         UtilityAbilityActivate?.Invoke();
     }
+
+    private void OnReloadPressed(InputAction.CallbackContext context)
+    {
+        Reload?.Invoke();
+    }
+
 }
